@@ -4,7 +4,7 @@ user-guide-title: Guía de Marketo
 user-guide-description: Documentación del producto de Marketo
 feature-set: Marketo Engage
 nudge: toc-retry
-source-git-commit: 376ea702dfd536192f50b7db0d08486462b70e87
+source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
 workflow-type: tm+mt
 source-wordcount: '8953'
 ht-degree: 96%
@@ -111,7 +111,7 @@ ht-degree: 96%
       + [Habilitar límites de comunicación](product-docs/administration/email-setup/enable-communication-limits.md)
       + [Habilitar restricciones de persona para campañas inteligentes](product-docs/administration/email-setup/enable-person-restrictions-for-smart-campaigns.md)
       + [Seguimiento de aperturas de correo electrónico en el nivel de campaña](product-docs/administration/email-setup/email-open-tracking-at-campaign-level.md)
-      + {hide-from-toc}[Seguimiento de correo electrónico en el nivel de persona](product-docs/administration/email-setup/email-tracking-at-person-level.md)
+      + [Seguimiento de correo electrónico a nivel de persona](product-docs/administration/email-setup/email-tracking-at-person-level.md)
       + [Filtrar actividad del bot de correo electrónico](product-docs/administration/email-setup/filtering-email-bot-activity.md)
       + [Quitar texto de cancelación de suscripción](product-docs/administration/email-setup/remove-unsubscribe-text.md)
     + Administración de campos {#field-management}
