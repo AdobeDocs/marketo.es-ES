@@ -4,7 +4,7 @@ title: Perspectivas de superficie
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 93860bbe8ed1d8396c0d97692fe45609932cc060
+source-git-commit: 3b17378e0bddc10239dd9370ee0d6038312a4cd6
 workflow-type: tm+mt
 source-wordcount: '1250'
 ht-degree: 1%
@@ -142,9 +142,9 @@ Utilice estas indicaciones como punto de partida. Reemplace fechas y nombres con
 - &quot;Mostrar el coste por éxito de los programas de seminarios web&quot;.
 - &quot;¿Qué programas influyeron más en la canalización?&quot;
 
-### Base de datos de posibles clientes {#lead-database}
+### Base de datos de personas/posibles clientes {#database}
 
-- &quot;Resumir mi base de datos de posibles clientes: comercializables frente a no optados frente a no válidos&quot;.
+- &quot;Resumir mi base de datos: comercializable frente a excluido frente a no válido&quot;.
 - &quot;¿De dónde vienen mis pistas?&quot;
 - &quot;¿Qué fuentes tienen las peores tasas de correo electrónico no válido?&quot;
 - &quot;Nuevas oportunidades mensuales en los últimos 12 meses&quot;.
