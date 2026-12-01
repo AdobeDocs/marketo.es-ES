@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # Notas de la versión: noviembre de 2026 {#release-notes-nov-26}
@@ -52,6 +52,16 @@ Las siguientes características caen dentro del ciclo de lanzamiento estándar y
    <td><strong>Seguimiento de correo electrónico en el nivel de persona</strong>: las invalidaciones del seguimiento de correo electrónico en el nivel de persona le permiten controlar la apertura del correo electrónico y el rastreo de clics de una persona individual; se admiten los requisitos de consentimiento y privacidad.</td>
    <td>Publicado</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">Seguimiento de correo electrónico a nivel de persona</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>Aptitud para la observación</strong>: haga preguntas en lenguaje sencillo para comprender la actividad en su entorno de Marketo Engage (por ejemplo, qué cambió el campo de una persona, por qué actuó o no una campaña, etc.).</td>
+   <td>Publicado</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">Observabilidad</a></td>
   </tr>
   <tr>
    <td> </td>

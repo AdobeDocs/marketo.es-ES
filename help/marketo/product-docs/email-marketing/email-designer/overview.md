@@ -1,8 +1,8 @@
 ---
 solution: Marketo Engage
 product: marketo
-description: Obtenga información acerca de Email Designer y su editor de arrastrar y soltar. Cree y personalice plantillas de correo electrónico en Marketo Engage para mejorar la productividad.
-title: Información general
+description: Obtenga información acerca de la interfaz de arrastrar y soltar de Designer de correo electrónico, las plantillas, los módulos y las temáticas de marca listos para usar, además de cómo acceder a ella y empezar hoy mismo.
+title: Información general del diseñador de correo electrónico
 feature: Email Designer
 exl-id: d31ce148-1feb-411e-bd10-453a6c7878fb
 TQID: 'https://experienceleague.adobe.com/cw1syg5OvYwuB1v-MnQEmW7NB5-A5TnkBn-bnxEzFgw'
@@ -34,22 +34,20 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '682'
-ht-degree: 89%
+source-wordcount: '680'
+ht-degree: 35%
 ---
 # Información general del diseñador de correo electrónico {#overview}
 
-Le damos la bienvenida al nuevo Diseñador de correo electrónico de Adobe Marketo Engage.
-
-El diseñador de correo electrónico es la última innovación en Marketo Engage concebido para proporcionar una experiencia renovada de creación de correos electrónicos y plantillas de correo electrónico para mejorar la productividad y la eficacia al proporcionar un editor visual de arrastrar y soltar junto con plantillas predeterminadas estándar. Cree fácilmente plantillas de correo electrónico personalizadas sin tener que gastar dinero en proveedores.
+Email Designer ofrece una alternativa moderna al antiguo editor de correo electrónico, con una interfaz visual de arrastrar y soltar y plantillas estándar listas para usar que mejoran la productividad y la eficacia. Permite crear y personalizar plantillas de correo electrónico de forma interna, sin necesidad de pagar por proveedores externos.
 
 ## Acceso {#how-to-access}
 
 +++Cómo acceder al diseñador de correo electrónico.
 
-Para acceder al nuevo Diseñador de correo electrónico, debe migrar la suscripción de Marketo Engage al [Sistema de administración de identidades de Adobe (IMS)](https://experienceleague.adobe.com/es/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si el suyo aún no se ha actualizado y desea solicitar que se agilice, póngase en contacto con el equipo de cuentas de Adobe (su administrador de cuentas) o con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+Para acceder al Designer de correo electrónico, su suscripción a Marketo Engage debe migrarse al [Sistema Identity Management de Adobe (IMS)](https://experienceleague.adobe.com/es/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si el suyo aún no se ha migrado, comuníquese con el equipo de cuenta de Adobe (su administrador de cuentas) o con [Soporte técnico de Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
 
 ### Añadir usuarios {#add-users}
 
@@ -71,43 +69,45 @@ Para acceder al nuevo Diseñador de correo electrónico, debe migrar la suscripc
 
 ### Introducción {#getting-started}
 
-* [Creación de correo electrónico](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"}: aprenda a crear, diseñar y hacer referencia a un correo electrónico en el nuevo editor.
+El artículo de [Creación de correo electrónico](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"} incluye todo lo necesario para comenzar. Obtenga información sobre cómo crear, diseñar y hacer referencia a un correo electrónico en Designer de correo electrónico.
 
-* [Creación de plantillas de correo electrónico](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}: aprenda a crear, diseñar y acceder a una plantilla de correo electrónico en el nuevo editor.
+**Otros artículos de introducción útiles**
+
+* [Creación de plantillas de correo electrónico](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}: Aprenda a crear, diseñar y acceder a una plantilla de correo electrónico en el Designer de correo electrónico.
 
 * [Fragmentos](/help/marketo/product-docs/email-marketing/email-designer/fragments.md){target="_blank"}: aprenda a crear y utilizar fragmentos de contenido visual como componentes reutilizables para correos electrónicos y plantillas de correo electrónico.
 
-### Nuevas funciones {#new-features}
+### Últimas funciones {#latest-features}
 
-* [Conversor de imagen a HTML](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: cargue un archivo de imagen PNG/JPEG compatible de un mensaje de correo electrónico y se convertirá automáticamente a HTML para utilizarlo en el nuevo Diseñador de correo electrónico.
+* [Módulos](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: acceda a una biblioteca de módulos: bloques de contenido completamente estructurados y listos para usar diseñados para acelerar el ensamblado por correo electrónico y promover la coherencia del diseño en todas las comunicaciones.
+
+* [Conversor de imagen a HTML](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}: cargue un archivo de imagen PNG/JPEG compatible de un mensaje de correo electrónico y se convertirá automáticamente a HTML para utilizarlo en el Designer de correo electrónico.
 
 * [Temas de marca](/help/marketo/product-docs/email-marketing/email-designer/brands/brand-themes.md){target="_blank"}: defina los temas de marca en Marketo Engage. Las configuraciones del estilo se pueden reutilizar y aplicar en plantillas de correo electrónico y otros recursos de correo electrónico para mantener la uniformidad de la marca.
 
-* [Importador de plantillas](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}: importe plantillas de correo electrónico desde el editor de correo electrónico clásico para crear plantillas compatibles con el nuevo Diseñador de correo electrónico en Design Studio.
-
-* [Contenido condicional](/help/marketo/product-docs/email-marketing/email-designer/conditional-content.md){target="_blank"}: función de paridad del nuevo Diseñador de correo electrónico, que le permite lograr una personalización de correo electrónico más allá de los tokens.
+* [Importador de plantillas](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}: importe plantillas de correo electrónico desde el editor de correo electrónico heredado para crear plantillas compatibles con el Designer de correo electrónico en Design Studio.
 
 ## Preguntas frecuentes {#faq}
 
-**¿Cuándo quedará obsoleto el editor de correo electrónico clásico?**
+**¿Cuándo quedará obsoleto el editor de correo electrónico heredado?**
 
-Aunque el editor clásico finalmente quedará obsoleto, no hay una fecha específica en este momento. Pero habrá _un aviso de_ meses antes de la desaprobación.
+Aunque el editor de correo electrónico heredado dejará de usarse, no hay una fecha específica en este momento. Se le dará _un aviso de_ meses antes de la desaprobación.
 
-**¿En qué programas puedo usar los nuevos correos electrónicos del Diseñador de correo electrónico?**
+**¿En qué programas puedo usar los correos electrónicos de Designer de correo electrónico?**
 
-Los nuevos correos electrónicos del Diseñador de correo electrónico son accesibles en todos los programas (con la única excepción de los programas de seminarios web interactivos). La clonación también está disponible.
+Los correos electrónicos de Designer de correo electrónico son accesibles en todos los programas (con la única excepción de los programas de seminarios web interactivos). La clonación también está disponible.
 
-**¿Funcionarán las plantillas de correo electrónico existentes en el nuevo diseñador?**
+**¿Funcionarán las plantillas de correo electrónico del editor heredado en el Designer de correo electrónico?**
 
-Sí, pero [deben importarse](/help/marketo/product-docs/email-marketing/email-designer/import-template.md).
+Sí, pero primero deben importarse. [Más información](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}.
 
-**¿Puedo mover fácilmente nuevos recursos del diseñador a un programa diferente?**
+**¿Puedo mover fácilmente los recursos de Designer de correo electrónico a un programa diferente?**
 
-Sí.
+¡Sí!
 
-**¿Se pueden editar los recursos a través de la API en el nuevo Diseñador de correo electrónico?**
+**¿Se pueden editar los recursos mediante API en el Designer de correo electrónico?**
 
-En la actualidad, el nuevo Diseñador de correo electrónico no admite la edición de recursos a través de la API.
+Email Designer no admite la edición de recursos mediante API en este momento.
 
 **¿Hay alguna forma de reforzar la marca (fuentes, logotipos y colores)?**
 
@@ -115,13 +115,13 @@ Sí. Cree y administre sus directrices de marca con [temas de marca](/help/marke
 
 **¿Hará que los módulos para plantillas sean más personalizables y escalables?**
 
-Sí, absolutamente, más personalizable con nuestro editor de WYSIWYG (lo que se ve es lo que se obtiene).
+Sí, los módulos se podrán personalizar mejor con nuestro editor de WYSIWYG (lo que se ve es lo que se obtiene).
 
-**¿Cómo funciona el proceso de creación de plantillas de correo electrónico en el nuevo diseñador? ¿Es WYSIWYG, o requiere conocimientos de HTML?**
+**¿Cómo funciona el proceso de creación de plantillas de correo electrónico en el Designer de correo electrónico? ¿Es WYSIWYG, o requiere conocimientos de HTML?**
 
-Es WYSIWYG; no es necesario tener conocimientos de HTML. Puede crear fácilmente plantillas en el diseñador, lo que reduce la necesidad de desarrolladores web externos. Sin embargo, aún tiene la opción de actualizar CSS y editar secciones individuales a través de HTML.
+Es WYSIWYG; no es necesario tener conocimientos de HTML. Puede crear plantillas fácilmente en Email Designer, lo que reduce la necesidad de desarrolladores web externos. Sin embargo, aún tiene la opción de actualizar CSS y editar secciones individuales a través de HTML.
 
-**¿Admite el lenguaje AMP el nuevo Diseñador de correo electrónico?**
+**¿Admite el Designer de correo electrónico el lenguaje AMP?**
 
 En este momento no admite AMP.
 
@@ -129,6 +129,6 @@ En este momento no admite AMP.
 
 Si inicia sesión en Marketo Engage a través de [Adobe Experience Cloud](https://experiencecloud.adobe.com/){target="_blank"}, se ha migrado su suscripción.
 
-**¿Qué exploradores puedo usar con el nuevo Diseñador de correo electrónico?**
+**¿Qué exploradores puedo usar con el Designer de correo electrónico?**
 
 Se recomienda utilizar Google Chrome, Apple Safari, Microsoft Edge o Mozilla Firefox en este momento.
