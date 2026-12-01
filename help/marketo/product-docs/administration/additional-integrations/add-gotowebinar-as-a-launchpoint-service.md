@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '158'
 ht-degree: 1%
@@ -39,23 +39,21 @@ Marketo administra el registro y la asistencia de [!DNL GoToWebinar].
 
 1. En Mi Marketo, haz clic en **[!UICONTROL Administrador]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-1.png)
-
 1. Haga clic en **[!UICONTROL LaunchPoint]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-2.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-1.png)
 
 1. Seleccione **[!UICONTROL Nuevo]** y **[!UICONTROL Nuevo servicio]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-3.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-2.png)
 
 1. Escriba un **[!UICONTROL Nombre para mostrar]**. En **[!UICONTROL Servicio]**, seleccione **[!UICONTROL IrAlSeminarioWeb]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-4.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-3.png)
 
 1. Haga clic en **[!UICONTROL Iniciar sesión en GoToWebinar]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-5.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-4.png)
 
    >[!NOTE]
    >
@@ -63,15 +61,11 @@ Marketo administra el registro y la asistencia de [!DNL GoToWebinar].
 
 1. En la ventana emergente de inicio de sesión de [!DNL GoToWebinar], escribe el correo electrónico y la contraseña de **[!UICONTROL GoToWebinar]** y haz clic en **[!UICONTROL Iniciar sesión]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-6.png)
-
 1. Una vez cerrada la ventana, haz clic en **[!UICONTROL Crear]**.
 
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-7.png)
+   ![](assets/add-gotowebinar-as-a-launchpoint-service-5.png)
 
 1. Su cuenta de **[!UICONTROL GoToWebinar]** ahora está sincronizada con Marketo.
-
-   ![](assets/add-gotowebinar-as-a-launchpoint-service-8.png)
 
 >[!CAUTION]
 >
