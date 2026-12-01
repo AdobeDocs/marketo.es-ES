@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '313'
 ht-degree: 2%
@@ -47,15 +47,13 @@ Obtenga más información acerca de la característica de importación de conver
 
 1. En Mi Marketo, haz clic en **[!UICONTROL Administrador]**.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
-
 1. Seleccione **[!UICONTROL LaunchPoint]**.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
+   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
 
 1. Haga clic en el menú desplegable **[!UICONTROL Nuevo]** y seleccione **[!UICONTROL Nuevo servicio]**.
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-3.png)
+   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
 
 1. Escriba un **[!UICONTROL Nombre para mostrar]** y seleccione **[!UICONTROL Google AdWords]**.
 
