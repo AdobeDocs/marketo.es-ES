@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: a1d03d3aa38dbc3bac35338fefbd3368c2db5611
 workflow-type: tm+mt
-source-wordcount: '117'
-ht-degree: 4%
+source-wordcount: '105'
+ht-degree: 2%
 ---
 # Agregar [!DNL Webex] como servicio [!DNL LaunchPoint] {#add-webex-as-a-launchpoint-service}
 
@@ -31,35 +31,29 @@ Marketo Engage administra el registro y la asistencia a [!DNL Webex] seminarios 
 
 1. En Mi Marketo, haz clic en **[!UICONTROL Administrador]**.
 
+1. Haga clic en **[!UICONTROL LaunchPoint]**.
+
    ![](assets/add-webex-as-a-launchpoint-service-1.png)
 
-1. Haga clic en **[!UICONTROL LaunchPoint]**.
+1. Select **[!UICONTROL Nuevo]** y después **[!UICONTROL Nuevo servicio]**.
 
    ![](assets/add-webex-as-a-launchpoint-service-2.png)
 
-1. Seleccione **[!UICONTROL Nuevo]** y después **[!UICONTROL Nuevo servicio]**.
+1. Escriba un **[!UICONTROL Nombre para mostrar]**. En el menú desplegable **[!UICONTROL Servicio]**, seleccione **[!UICONTROL Seminarios web de Webex]**.
 
    ![](assets/add-webex-as-a-launchpoint-service-3.png)
 
-1. Escriba un **[!UICONTROL Nombre para mostrar]**. En el menú desplegable **[!UICONTROL Servicio]**, seleccione **[!UICONTROL Seminarios web de Webex]**.
+1. Haga Clic En **[!UICONTROL Iniciar Sesión En Webinars De Webex]**.
 
    ![](assets/add-webex-as-a-launchpoint-service-4.png)
 
-1. Haga Clic En **[!UICONTROL Iniciar Sesión En Webinars De Webex]**.
+1. Webex se abre en una nueva pestaña. Inicie sesión con sus credenciales de Webex.
+
+1. Después de iniciar sesión correctamente en Webex, haga clic en **[!UICONTROL Crear]** en el modal de Marketo.
 
    ![](assets/add-webex-as-a-launchpoint-service-5.png)
 
-1. Webex se abre en una nueva pestaña. Inicie sesión con sus credenciales de Webex.
-
-   ![](assets/add-webex-as-a-launchpoint-service-6.png)
-
-1. Una vez que el inicio de sesión se haya realizado correctamente, la pestaña se cerrará y el modal _New Service_ de Marketo Engage indicará &quot;La cuenta de Webex Webinars está establecida&quot;. Haga clic en **[!UICONTROL Crear]**.
-
-   ![](assets/add-webex-as-a-launchpoint-service-7.png)
-
 Su **[!DNL Webex]** se ha sincronizado con Marketo.
-
-![](assets/add-webex-as-a-launchpoint-service-8.png)
 
 >[!MORELIKETHIS]
 >
