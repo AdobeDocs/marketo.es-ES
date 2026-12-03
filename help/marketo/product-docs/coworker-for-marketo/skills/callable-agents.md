@@ -4,9 +4,9 @@ title: Agentes a los que llamar
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 44aea0fb30c2793856e910d7ecc638e2e661a6a9
+source-git-commit: bd5f1409b343f2825fa1d66fdf70bc2093514701
 workflow-type: tm+mt
-source-wordcount: '1971'
+source-wordcount: '2005'
 ht-degree: 1%
 ---
 # Agentes a los que llamar {#callable-agents}
@@ -32,7 +32,7 @@ Los agentes a los que llamar le permiten utilizar un agente de IA como paso en u
 
    ![](assets/callable-agents-2.png)
 
-1. Seleccione **[!UICONTROL Crear agente al que llamar]**.
+1. Select **[!UICONTROL Crear agente al que llamar]**.
 
    ![](assets/callable-agents-3.png)
 
@@ -98,7 +98,7 @@ Elija una plantilla para rellenar previamente las instrucciones, los campos de e
 
 ### Guardar como borrador o publicar {#save-as-a-draft-or-publish}
 
-Seleccione **[!UICONTROL Guardar]** para guardar el agente como borrador. Los borradores se pueden editar, pero no están disponibles como pasos del flujo de campaña inteligente. Seleccione **[!UICONTROL Guardar y publicar]** cuando el agente esté listo. Marketo Engage hace que el agente esté disponible como paso de flujo y le devuelve a la lista de agentes con una confirmación de publicación. Seleccione **[!UICONTROL Cancelar]** para salir sin guardar.
+Select **[!UICONTROL Guardar]** para guardar el agente como borrador. Los borradores se pueden editar, pero no están disponibles como pasos del flujo de campaña inteligente. Select **[!UICONTROL Guardar y publicar]** cuando el agente esté listo. Marketo Engage hace que el agente esté disponible como paso de flujo y le devuelve a la lista de agentes con una confirmación de publicación. Select **[!UICONTROL Cancelar]** para salir sin guardar.
 
 | Estado | Significado | Acción disponible |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ Seleccione **[!UICONTROL Guardar]** para guardar el agente como borrador. Los bo
 
 ### Editar, comprobar el uso o eliminar {#edit-check-usage-or-delete}
 
-- Seleccione **[!UICONTROL Editar]** en un borrador para cambiarlo. **[!UICONTROL Guardar]** le mantiene en la página y muestra una confirmación de &quot;Agente guardado&quot;. También puede seleccionar **[!UICONTROL Guardar y publicar]**, **[!UICONTROL Cancelar]** o **[!UICONTROL Eliminar]**.
+- Select **[!UICONTROL Editar]** en un borrador para cambiarlo. **[!UICONTROL Guardar]** le mantiene en la página y muestra una confirmación de &quot;Agente guardado&quot;. También puede seleccionar **[!UICONTROL Guardar y publicar]**, **[!UICONTROL Cancelar]** o **[!UICONTROL Eliminar]**.
 - Los agentes publicados están congelados porque las campañas inteligentes pueden depender de ellos. Cree un nuevo agente para realizar cambios.
 - Compruebe **[!UICONTROL Utilizado por]** para ver qué campañas inteligentes hacen referencia a un agente antes de eliminar un agente o cambiar su configuración de campaña.
 - No puede eliminar un agente mientras lo siga utilizando una campaña inteligente. Elimine el paso de flujo del agente de cada campaña enumerada y, a continuación, elimine el agente.
@@ -140,7 +140,6 @@ Seleccione **[!UICONTROL Guardar]** para guardar el agente como borrador. Los bo
 | Campos de salida | 1-20; cada uno debe asignarse a un campo de posible cliente actualizable |
 | Nombre del campo de salida | Hasta 64 caracteres; letras, dígitos y guiones bajos; comienza con una letra o guion bajo; único |
 | Instrucciones del campo de salida | Hasta 512 caracteres |
-| Posibles clientes por solicitud | Hasta 1000 posibles clientes de Marketo Engage, procesados en paralelo |
 
 ## Filtrado de contenido y gestión de datos {#content-screening-and-data-handling}
 
@@ -157,6 +156,8 @@ Cuando crea un agente o edita sus instrucciones, Marketo Engage las analiza para
 1. El agente procesa cada posible cliente de forma independiente y devuelve los campos de salida configurados.
 1. Marketo Engage escribe los resultados en los campos de posibles clientes asignados. Los campos modificados también aparecen como actividades de cambio de valor de datos estándar.
 1. La campaña pasa al siguiente paso.
+
+El tiempo de procesamiento puede variar según la demanda de servicio. El exceso de solicitudes se pone en cola y el procesamiento se puede ralentizar para administrar la demanda de forma justa entre los clientes. Durante una demanda excepcionalmente elevada, las solicitudes podrán ser rechazadas.
 
 El procesamiento es asincrónico. El paso de flujo espera un resultado hasta la ventana de espera de paso de flujo en Marketo Engage. Si un posible cliente falla (por ejemplo, debido a un tiempo de espera), ese posible cliente recibe una actividad de error y otros posibles clientes continúan. Cada resultado aparece en el registro de actividad del posible cliente para el agente al que llamar.
 
@@ -190,7 +191,7 @@ Antes de activar una campaña para todos los posibles clientes:
 | No puede editar un agente publicado. | Los agentes publicados están congelados. Cree un nuevo agente para realizar cambios. |
 | No puede eliminar un agente. | Elimine su paso de flujo de cada campaña inteligente enumerada como con el agente y, a continuación, elimínelo. |
 | Un nombre de campo se comunica como reservado. | Elija un nombre de campo de salida diferente, como `qualificationReason`, y vuelva a guardar. |
-| Algunos posibles clientes reciben una actividad de error. | Compruebe el registro de actividad del posible cliente. Los errores individuales, incluidos los tiempos de espera o las violaciones de las políticas de contenido, no afectan a otros posibles clientes. |
+| Algunos posibles clientes reciben una actividad de error. | Consulte el registro de actividad del posible cliente para obtener detalles sobre el error. Pueden producirse errores debido a tiempos de espera, infracciones de la directiva de contenido o a una demanda de servicio excepcionalmente alta. Un error en un posible cliente no impide que se procesen otros posibles clientes. |
 | Resultados inesperados. | Especifique las instrucciones, agregue ejemplos, perfeccione las instrucciones de campo y vuelva a probarlas con un pequeño conjunto de posibles clientes. |
 
 ## Próximos pasos {#next-steps}
