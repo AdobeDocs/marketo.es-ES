@@ -10,11 +10,11 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '67'
-ht-degree: 32%
+source-wordcount: '64'
+ht-degree: 34%
 ---
 # No puedo acceder a mi cuenta. ¿Qué debo hacer? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-En este momento, la única manera de desbloquear tu cuenta es poniéndote en contacto con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support#).
+En este momento, la única manera de desbloquear tu cuenta es poniéndote en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es#).

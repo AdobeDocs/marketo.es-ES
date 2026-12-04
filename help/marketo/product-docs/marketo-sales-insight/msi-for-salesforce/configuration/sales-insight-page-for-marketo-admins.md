@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '416'
-ht-degree: 3%
+source-wordcount: '413'
+ht-degree: 2%
 ---
 # [!DNL Sales Insight] página para administradores de Marketo {#sales-insight-page-for-marketo-admins}
 
@@ -58,11 +58,11 @@ De manera predeterminada, [!DNL Marketo Sales Insight] usa el campo Puntuación 
 
    ![](assets/five.png)
 
-1. Seleccione el campo que desee utilizar para las estrellas.
+1. Select el campo que desea utilizar para las estrellas.
 
    ![](assets/six.png)
 
-1. Seleccione el campo que desee utilizar para las llamas.
+1. Select el campo que desea utilizar para las llamas.
 
    ![](assets/seven.png)
 
@@ -101,7 +101,7 @@ Cuando está habilitada, los usuarios de MSI pueden ver su fuente de posibles cl
 
 **Caducidad del token:**
 
-La caducidad del token se controla en el Administrador de funciones. Para habilitarlo o deshabilitarlo, comuníquese con [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support). Cuando se habilita, todos los tokens de Marketo caducan en un plazo de 10 minutos. Cuando está desactivado, los tokens de Marketo no caducan.
+La caducidad del token se controla en el Administrador de funciones. Para habilitarlo o deshabilitarlo, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es). Cuando se habilita, todos los tokens de Marketo caducan en un plazo de 10 minutos. Cuando está desactivado, los tokens de Marketo no caducan.
 
 Los tokens generados antes de habilitar la caducidad del token no tendrán una hora de caducidad con la que validarse, por lo que no caducarán aunque la función esté habilitada actualmente.
 

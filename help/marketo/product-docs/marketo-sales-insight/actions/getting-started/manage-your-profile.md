@@ -4,10 +4,10 @@ title: Administrar su perfil
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 8%
+source-wordcount: '276'
+ht-degree: 5%
 ---
 # Administrar su perfil {#manage-your-profile}
 
@@ -27,7 +27,7 @@ Aquí es donde puede actualizar su nombre y/o contraseña.
 
 >[!NOTE]
 >
->Su dirección de correo electrónico está configurada para verse solamente. Si necesita que lo cambien también, comuníquese con [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+>Su dirección de correo electrónico está configurada para verse solamente. Si necesita que lo cambien también, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).
 
 También puede cambiar la contraseña en esta sección. Los pasos se describen en este documento.
 

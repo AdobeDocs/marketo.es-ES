@@ -18,10 +18,10 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '168'
-ht-degree: 8%
+source-wordcount: '165'
+ht-degree: 4%
 ---
 # Agregar subdominios en [!UICONTROL Configuración de la cuenta] {#add-subdomains-in-account-settings}
 
@@ -49,4 +49,4 @@ Así se agregan subdominios a los dominios principales en [!UICONTROL Configurac
 
    >[!NOTE]
    >
-   >Si deseas agregar los dominios _primary_ a tu cuenta, ponte en contacto con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >Si deseas agregar los dominios _primary_ a tu cuenta, ponte en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).

@@ -21,10 +21,10 @@ feature_v2:
 subfeature_v2:
   - id: ffdd6159-0e10-4a57-8021-94e93bab8183
     internal-label: Event programs
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 87%
+source-wordcount: '552'
+ht-degree: 86%
 ---
 # Información general de seminarios web interactivos {#interactive-webinars-overview}
 
@@ -32,7 +32,7 @@ La función Seminarios web interactivos es la plataforma integrada para seminari
 
 >[!IMPORTANT]
 >
->Los seminarios web interactivos con tecnología de Adobe Connect son una función que se integra directamente en Adobe Connect. El uso de los seminarios web interactivos estará sujeto a términos y condiciones adicionales. Revise su contrato o [comuníquese con Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} para obtener información sobre los términos y condiciones adicionales.
+>Los seminarios web interactivos con tecnología de Adobe Connect son una función que se integra directamente en Adobe Connect. El uso de los seminarios web interactivos estará sujeto a términos y condiciones adicionales. Revise su contrato o [comuníquese con Adobe](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"} para obtener información sobre los términos y condiciones adicionales.
 
 ## ¿Qué son los seminarios web interactivos? {#what-is-interactive-webinars}
 

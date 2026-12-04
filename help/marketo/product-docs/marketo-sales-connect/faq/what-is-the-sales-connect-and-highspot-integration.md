@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '199'
+source-wordcount: '196'
 ht-degree: 4%
 ---
 # ¿Qué es la integración de [!DNL Sales Connect] y [!DNL Highspot]? {#what-is-the-sales-connect-and-highspot-integration}
@@ -36,7 +36,7 @@ Además de trabajar en [!DNL Sales Connect] en un explorador, la integración de
 
 ## Habilitando la integración de [!DNL Sales Connect] y [!DNL Highspot] {#enabling-the-sales-connect-and-highspot-integration}
 
-Si está interesado en habilitar la integración de [!DNL Highspot] para su equipo, comuníquese con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support#).
+Si está interesado en habilitar la integración de [!DNL Highspot] para su equipo, comuníquese con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es#).
 
 ## Uso de la integración {#how-to-use-the-integration}
 
@@ -44,12 +44,12 @@ Una vez habilitado, así es como se obtiene acceso al contenido de [!DNL Highspo
 
 1. Al redactar un correo electrónico en [!DNL Sales Connect] o [!DNL Outlook], elija **[!UICONTROL Agregar contenido]**.
 
-1. Seleccione **[!UICONTROL Punto Alto]**.
+1. Select **[!UICONTROL Highspot]**.
 
 1. Escribe el correo electrónico de tu cuenta de [!DNL Highspot] y haz clic en **[!UICONTROL Continuar]**.
 
 1. Escriba la contraseña de su cuenta de [!DNL Highspot] y haga clic en **[!UICONTROL Iniciar sesión]**.
 
-1. Seleccione el contenido de [!DNL Highspot] que desee insertar en el correo electrónico o plantilla y haga clic en **[!UICONTROL Agregar contenido]**.
+1. Select el contenido de [!DNL Highspot] que desea insertar en el correo electrónico o plantilla y haga clic en **[!UICONTROL Agregar contenido]**.
 
 1. El contenido se inserta en el correo electrónico o en la plantilla.

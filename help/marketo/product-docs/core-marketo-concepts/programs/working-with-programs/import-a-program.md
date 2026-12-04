@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1890727c45729d801a123686fc3ffc102b76048e
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '573'
-ht-degree: 3%
+source-wordcount: '570'
+ht-degree: 2%
 ---
 # Importar un programa {#import-a-program}
 
@@ -63,9 +63,9 @@ Un programa se puede importar de una suscripción de Marketo Engage a otra. Por 
    >
    >* La importación de programas solo está disponible para los usuarios que tienen roles con el permiso Importar programa habilitado. Más información acerca de [administrar roles de usuario y permisos](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}.
    >
-   >* Para conectar una cuenta de zona protegida a tu suscripción activa, ponte en contacto con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}.
+   >* Para conectar una cuenta de zona protegida a tu suscripción activa, ponte en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"}.
 
-1. Seleccione una **[!UICONTROL suscripción]** de Marketo y un programa para importar. Haga clic en **[!UICONTROL Next]**.
+1. Select **[!UICONTROL Suscripción]** a Marketo y un programa para importar. Haga clic en **[!UICONTROL Next]**.
 
    ![](assets/import-a-program-3.png)
 

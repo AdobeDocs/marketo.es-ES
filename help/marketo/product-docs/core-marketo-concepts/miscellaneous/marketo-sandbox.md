@@ -21,13 +21,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 306
-ht-degree: 3%
-
+source-wordcount: '303'
+ht-degree: 1%
 ---
-
 # Zona protegida de Marketo {#marketo-sandbox}
 
 Una zona protegida de Marketo Engage es una instancia adicional que se utiliza con fines de prueba antes de la implementación en el entorno de producción.
@@ -51,7 +49,7 @@ No se puede sincronizar una zona protegida de Marketo con su CRM normal si ya es
 
 ## Copia de instancia {#instance-copy}
 
-Puede enviar un caso de asistencia técnica solicitando una copia de instancia única para rellenar el espacio aislado. Sin embargo, la copia de instancia no llevará _todo_. Póngase en contacto con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support) para obtener más detalles.
+Puede enviar un caso de asistencia técnica solicitando una copia de instancia única para rellenar el espacio aislado. Sin embargo, la copia de instancia no llevará _todo_. Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es) para obtener más detalles.
 
 >[!NOTE]
 >

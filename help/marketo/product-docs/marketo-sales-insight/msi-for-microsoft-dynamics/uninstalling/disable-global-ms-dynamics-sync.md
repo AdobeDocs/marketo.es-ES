@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '70'
-ht-degree: 17%
+source-wordcount: '67'
+ht-degree: 7%
 ---
 # Deshabilitar sincronización global [!DNL MS Dynamics] {#disable-global-ms-dynamics-sync}
 
@@ -37,4 +37,4 @@ Siga estos sencillos pasos para deshabilitar la sincronización de [!DNL MS Dyna
 
    >[!NOTE]
    >
-   >Si no ves un botón [!UICONTROL Deshabilitar sincronización] en tu instancia, ponte en contacto con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >Si no ves un botón [!UICONTROL Deshabilitar sincronización] en tu instancia, ponte en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).

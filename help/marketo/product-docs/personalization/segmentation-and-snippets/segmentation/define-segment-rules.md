@@ -21,13 +21,11 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 403
-ht-degree: 3%
-
+source-wordcount: '400'
+ht-degree: 1%
 ---
-
 # Definir reglas de segmento {#define-segment-rules}
 
 La definición de reglas de segmentos le permite clasificar a sus recursos en diferentes grupos mutuamente excluyentes.
@@ -40,7 +38,7 @@ La definición de reglas de segmentos le permite clasificar a sus recursos en di
 
    ![](assets/image2017-3-28-14-3a7-3a42.png)
 
-1. Seleccione **[!UICONTROL Segmentaciones]** del árbol y luego haga clic en un **Segmento** en particular.
+1. Select **[!UICONTROL Segmentaciones]** del árbol y, a continuación, haga clic en un **segmento** en particular.
 
    ![](assets/image2017-3-28-14-3a11-3a15.png)
 
@@ -76,7 +74,7 @@ La definición de reglas de segmentos le permite clasificar a sus recursos en di
    >
    >El número total de segmentos que puede crear en una segmentación depende de la cantidad y el tipo de filtros utilizados, así como de la complejidad de la lógica de los segmentos. Aunque puede crear hasta 100 segmentos utilizando campos estándar, el uso de otros tipos de filtros puede aumentar la complejidad y es posible que la segmentación no se apruebe. Algunos ejemplos son: campos personalizados, miembros de la lista, campos de propietario del posible cliente y fases de ingresos.
    >
-   >Si recibe un mensaje de error durante la aprobación y necesita ayuda para reducir la complejidad de la segmentación, comuníquese con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >Si recibe un mensaje de error durante la aprobación y necesita ayuda para reducir la complejidad de la segmentación, comuníquese con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).
 
 1. Consulte el panel para obtener una descripción general rápida de los segmentos de un gráfico circular y de las reglas aplicadas.
 

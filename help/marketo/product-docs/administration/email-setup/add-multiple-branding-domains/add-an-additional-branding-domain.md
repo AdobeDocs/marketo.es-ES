@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '708'
-ht-degree: 20%
+source-wordcount: '693'
+ht-degree: 15%
 ---
 # Añadir un dominio de personalización de marca adicional {#add-an-additional-branding-domain}
 
@@ -52,7 +52,7 @@ Agregue un dominio de promoción de la marca adicional cuando ejecute varias mar
 >
 >* _Convertir en dominio principal_: conviértalo en su dominio principal, y todos los correos electrónicos existentes no enviados que estén configurados en &quot;Predeterminado&quot; y todos los correos electrónicos recién creados se establecerán de forma predeterminada en el dominio principal. Puede [sobrescribir esto por correo electrónico](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/overwrite-primary-domain-for-emails.md){target="_blank"}.
 >
->* _Generar certificado SSL_: puede crear una capa de sockets seguros (SSL) con la creación del dominio. El primer dominio de seguimiento iniciará una configuración única de la infraestructura que puede tardar unas horas. Se le notificará una vez finalizado y podrá configurar el primer dominio. Para agregar SSL a los dominios existentes, comuníquese con [Soporte técnico de Marketo](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+>* _Generar certificado SSL_: puede crear una capa de sockets seguros (SSL) con la creación del dominio. El primer dominio de seguimiento iniciará una configuración única de la infraestructura que puede tardar unas horas. Se le notificará una vez finalizado y podrá configurar el primer dominio. Para agregar SSL a los dominios existentes, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"}.
 
 ## Editar SSL para dominios existentes
 
@@ -98,7 +98,7 @@ Siga estos pasos para habilitar SSL para los dominios existentes.
   </tr>
   <tr>
     <td><i>Error inesperado al crear un dominio. Póngase en contacto con Soporte para obtener ayuda.</i></td>
-    <td>Se ha producido un error inesperado. Recopile registros y detalles del error y escale el problema a <a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Soporte técnico de Marketo</a>.</td>
+    <td>Se ha producido un error inesperado. Recopile registros y detalles del error y escale el problema a <a href="https://experienceleague.adobe.com/support/v2/?lang=es" target="_blank">Soporte técnico de Marketo</a>.</td>
   </tr>
 </tbody></table>
 
@@ -106,11 +106,11 @@ Siga estos pasos para habilitar SSL para los dominios existentes.
 
 * **Asignación de DNS para dominio en Marketo Engage**: antes de agregar dominios en la interfaz de usuario, debe [asignar CNAME a un dominio proporcionado por Marketo](https://experienceleague.adobe.com/es/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **SSL personalizados**: Si necesita un SSL personalizado, envíe un [ticket de asistencia](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}. No utilice la casilla de verificación de autoservicio para la creación SSL.
+* **SSL personalizados**: Si necesita un SSL personalizado, envíe un [ticket de asistencia](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"}. No utilice la casilla de verificación de autoservicio para la creación SSL.
 
-* **SSL preexistentes**: Al agregar un dominio, el sistema comprueba los SSL preexistentes, que pueden haberse creado manualmente anteriormente. Si encuentra esta validación, cree su dominio sin seleccionar la creación de SSL y póngase en contacto con el [soporte técnico](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} para que se conecten.
+* **SSL preexistentes**: Al agregar un dominio, el sistema comprueba los SSL preexistentes, que pueden haberse creado manualmente anteriormente. Si encuentra esta validación, cree su dominio sin seleccionar la creación de SSL y póngase en contacto con el [soporte técnico](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"} para que se conecten.
 
-* **Eliminación de dominios**: Al eliminar automáticamente un dominio **no** se elimina el certificado SSL. Esta protección evita los errores de usuario que hacen que un sitio web no tenga certificados SSL. Si desea quitar los certificados SSL, [póngase en contacto con el soporte técnico](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* **Eliminación de dominios**: Al eliminar automáticamente un dominio **no** se elimina el certificado SSL. Esta protección evita los errores de usuario que hacen que un sitio web no tenga certificados SSL. Si desea quitar los certificados SSL, [póngase en contacto con el soporte técnico](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"}.
 
 * Si el dominio que agrega aparece como cualquier otro que no sea CNAME, se bloqueará la capacidad de agregar más dominios de seguimiento con marca. Deberá editar cualquier dominio existente y asegurarse de que sea un registro CNAME y no, por ejemplo, un registro A. El botón Añadir comprueba dinámicamente solo los CNAME.
 

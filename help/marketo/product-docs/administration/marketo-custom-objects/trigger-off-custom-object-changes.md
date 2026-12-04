@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '203'
-ht-degree: 8%
+source-wordcount: '200'
+ht-degree: 5%
 ---
 # Desactivar cambios en objetos personalizables {#trigger-off-custom-object-changes}
 
@@ -36,7 +36,7 @@ ht-degree: 8%
 >
 >* Como déclencheur, no como filtro
 >
->Póngase en contacto con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support) para que se habiliten los Déclencheur de cambio de objeto personalizado.
+>Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es) para que se habiliten los Déclencheur de cambio de objeto personalizado.
 
 En la lista inteligente de una campaña inteligente, puede almacenar en déclencheur una acción de flujo cuando se agrega un objeto personalizado a una persona o compañía. También puede crear una lista inteligente que use _change_ en un objeto personalizado como déclencheur. Por ejemplo, utilícelo para enviar un correo electrónico cuando se actualice un nombre de curso.
 
@@ -56,7 +56,7 @@ En la lista inteligente de una campaña inteligente, puede almacenar en déclenc
 
    ![](assets/trigger-off-custom-object-changes-3.png)
 
-1. Seleccione [!UICONTROL atributo de déclencheur].
+1. Select el [!UICONTROL atributo de déclencheur].
 
    ![](assets/trigger-off-custom-object-changes-4.png)
 

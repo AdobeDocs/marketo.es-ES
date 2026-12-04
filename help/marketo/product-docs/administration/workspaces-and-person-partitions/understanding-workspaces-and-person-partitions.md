@@ -33,10 +33,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '553'
-ht-degree: 76%
+source-wordcount: '547'
+ht-degree: 74%
 ---
 # Explicación de espacios de trabajo y particiones de personas {#understanding-workspaces-and-person-partitions}
 
@@ -44,7 +44,7 @@ ht-degree: 76%
 
 >[!CAUTION]
 >
->La configuración de los espacios de trabajo puede ser compleja. Póngase en contacto con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support) para averiguar si son adecuados para usted.
+>La configuración de los espacios de trabajo puede ser compleja. Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es) para averiguar si son adecuados para usted.
 
 Los espacios de trabajo son áreas independientes en Marketo que contienen recursos de marketing como programas, páginas de aterrizaje, correos electrónicos y mucho más. Pueden ser utilizados por varias personas. Cada usuario tiene acceso a uno o más espacios de trabajo.
 
@@ -136,7 +136,7 @@ Para mover recursos a un nuevo espacio de trabajo, colóquelos en una carpeta y 
 
 ## Particiones de personas {#person-partitions}
 
-Las particiones de personas actúan como bases de datos independientes. Cada partición tiene su propio grupo de personas que no se desduplica ni se mezcla con otras particiones. Si el caso práctico comercial requiere registros duplicados con la misma dirección de correo electrónico, comuníquese con [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+Las particiones de personas actúan como bases de datos independientes. Cada partición tiene su propio grupo de personas que no se desduplica ni se mezcla con otras particiones. Si el caso práctico comercial requiere registros duplicados con la misma dirección de correo electrónico, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).
 
 Puede asignar particiones de personas a [espacios de trabajo](create-a-new-workspace.md) con las siguientes configuraciones:
 

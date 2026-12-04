@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '107'
-ht-degree: 14%
+source-wordcount: '104'
+ht-degree: 7%
 ---
 # Error inesperado en Gmail {#unexpected-error-in-gmail}
 
@@ -26,4 +26,4 @@ Si recibe un &quot;Error inesperado&quot; en Gmail al intentar enviar un correo 
 
 1. Después de desconectarse, haga clic en **[!UICONTROL Conectarse a Google]**.
 
-   Una vez que vuelva a conectarse, vuelva a Gmail y actualice la página e intente enviar el correo electrónico de nuevo. Si sigue sin funcionar, [envíe un ticket](https://nation.marketo.com/t5/Support/ct-p/Support) a nuestro equipo de atención al cliente.
+   Una vez que vuelva a conectarse, vuelva a Gmail y actualice la página e intente enviar el correo electrónico de nuevo. Si sigue sin funcionar, [envíe un ticket](https://experienceleague.adobe.com/support/v2/?lang=es) a nuestro equipo de atención al cliente.

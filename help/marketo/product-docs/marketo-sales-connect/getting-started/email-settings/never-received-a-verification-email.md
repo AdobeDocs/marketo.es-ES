@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '63'
-ht-degree: 26%
+source-wordcount: '60'
+ht-degree: 16%
 ---
 # Nunca he recibido un correo electrónico de verificación {#never-received-a-verification-email}
 
@@ -22,4 +22,4 @@ ht-degree: 26%
 
 En primer lugar, asegúrese de que no esté en la carpeta de correo no deseado.
 
-Si no encuentra el correo electrónico, comuníquese con [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+Si no encuentra el correo electrónico, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).

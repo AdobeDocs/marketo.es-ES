@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '143'
-ht-degree: 15%
+source-wordcount: '140'
+ht-degree: 10%
 ---
 # Asignar particiones de persona a espacios de trabajo {#assign-person-partitions-to-workspaces}
 
@@ -35,7 +35,7 @@ Siga los pasos a continuación para editar las asignaciones de partición de per
 
 >[!CAUTION]
 >
->Los espacios de trabajo y las particiones de persona pueden ser complejos. Póngase en contacto con el [soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"} para obtener ayuda con la configuración.
+>Los espacios de trabajo y las particiones de persona pueden ser complejos. Póngase en contacto con el [soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"} para obtener ayuda con la configuración.
 
 1. En Mi Marketo, haz clic en **[!UICONTROL Administrador]**.
 
@@ -45,7 +45,7 @@ Siga los pasos a continuación para editar las asignaciones de partición de per
 
    ![](assets/assign-person-partitions-to-workspaces-2.png)
 
-1. Seleccione su área de trabajo y haga clic en **[!UICONTROL Editar Workspace]**.
+1. Select su área de trabajo y haga clic en **[!UICONTROL Editar Workspace]**.
 
    ![](assets/assign-person-partitions-to-workspaces-3.png)
 
