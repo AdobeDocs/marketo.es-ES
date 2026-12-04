@@ -79,7 +79,7 @@ SSO está desactivado de forma predeterminada. Siga estos pasos para habilitar S
 
    >[!NOTE]
    >
-   >Si no ve **[!UICONTROL Inicio de sesión único]** en **[!UICONTROL Administración]**, póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >Si no ve **[!UICONTROL Inicio de sesión único]** en **[!UICONTROL Administración]**, póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"}.
 
 1. En la sección **[!UICONTROL Configuración de SAML]**, haga clic en **[!UICONTROL Editar]**.
 

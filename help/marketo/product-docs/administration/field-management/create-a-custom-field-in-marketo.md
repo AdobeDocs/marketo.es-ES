@@ -52,7 +52,7 @@ Obtenga información sobre cómo crear un campo personalizado en Marketo Engage 
 
    >[!NOTE]
    >
-   >Aunque no puede seleccionar el objeto _Company_ usted mismo, puede solicitarlo poniéndose en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >Aunque no puede seleccionar el objeto _Company_ usted mismo, puede solicitarlo poniéndose en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"}.
 
 1. Elija el campo _[!UICONTROL Type]_. Esto cambiará la forma en que se procesa en las listas inteligentes y en los formularios de Marketo.
 

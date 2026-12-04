@@ -56,4 +56,4 @@ Ahora puede [agregar los dominios de promoción de la marca adicionales](/help/m
 
 >[!NOTE]
 >
->Si necesita actualizar o quitar un SSL existente, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+>Si necesita actualizar o quitar un SSL existente, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"}.

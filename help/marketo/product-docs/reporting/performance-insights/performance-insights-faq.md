@@ -99,7 +99,7 @@ Los campos personalizados, el tipo de oportunidad y los filtros ABM son todos at
 
 ## Deseo utilizar un campo de oportunidad de Salesforce personalizado para los informes de ingresos en lugar del campo de importe de oportunidad de Salesforce estándar. ¿MPI me permitirá hacer eso? {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-Sí. [Soporte de Marketo](https://experienceleague.adobe.com/support/v2/) puede reasignar el campo Cantidad de oportunidades de Marketo a un campo de oportunidad de Salesforce personalizado siempre y cuando el tipo de campo sea moneda. Dado que MPI señala al campo de cantidad de oportunidad de Marketo, MPI puede utilizar los datos del campo personalizado de Salesforce reasignado.
+Sí. [Soporte de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es) puede reasignar el campo Cantidad de oportunidades de Marketo a un campo de oportunidad de Salesforce personalizado siempre y cuando el tipo de campo sea moneda. Dado que MPI señala al campo de cantidad de oportunidad de Marketo, MPI puede utilizar los datos del campo personalizado de Salesforce reasignado.
 
 >[!NOTE]
 >

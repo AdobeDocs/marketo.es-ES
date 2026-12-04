@@ -74,7 +74,7 @@ La definición de reglas de segmentos le permite clasificar a sus recursos en di
    >
    >El número total de segmentos que puede crear en una segmentación depende de la cantidad y el tipo de filtros utilizados, así como de la complejidad de la lógica de los segmentos. Aunque puede crear hasta 100 segmentos utilizando campos estándar, el uso de otros tipos de filtros puede aumentar la complejidad y es posible que la segmentación no se apruebe. Algunos ejemplos son: campos personalizados, miembros de la lista, campos de propietario del posible cliente y fases de ingresos.
    >
-   >Si recibe un mensaje de error durante la aprobación y necesita ayuda para reducir la complejidad de la segmentación, comuníquese con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/).
+   >Si recibe un mensaje de error durante la aprobación y necesita ayuda para reducir la complejidad de la segmentación, comuníquese con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).
 
 1. Consulte el panel para obtener una descripción general rápida de los segmentos de un gráfico circular y de las reglas aplicadas.
 

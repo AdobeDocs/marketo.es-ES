@@ -27,7 +27,7 @@ Aquí es donde puede actualizar su nombre y/o contraseña.
 
 >[!NOTE]
 >
->Su dirección de correo electrónico está configurada para verse solamente. Si necesita que lo cambien también, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/).
+>Su dirección de correo electrónico está configurada para verse solamente. Si necesita que lo cambien también, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).
 
 También puede cambiar la contraseña en esta sección. Los pasos se describen en este documento.
 

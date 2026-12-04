@@ -41,4 +41,4 @@ Si tiene una identidad de correo electrónico no verificada, siga los pasos a co
 
 >[!NOTE]
 >
->Si no recibe el correo electrónico de verificación, compruebe su carpeta de correo no deseado. Si no está ahí, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/).
+>Si no recibe el correo electrónico de verificación, compruebe su carpeta de correo no deseado. Si no está ahí, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).

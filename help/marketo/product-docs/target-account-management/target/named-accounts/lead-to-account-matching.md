@@ -58,11 +58,11 @@ Dado que la coincidencia de cliente potencial con cuenta de Marketo es una carac
 
 >[!NOTE]
 >
->Si utiliza LeanData en Salesforce para realizar la coincidencia de cliente potencial con cuenta, Marketo tiene una integración que sincronizará esas coincidencias con la instancia de Marketo. Para habilitar esa función, comuníquese con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/). Aprenda a configurar LeanData a continuación.
+>Si utiliza LeanData en Salesforce para realizar la coincidencia de cliente potencial con cuenta, Marketo tiene una integración que sincronizará esas coincidencias con la instancia de Marketo. Para habilitar esa función, comuníquese con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es). Aprenda a configurar LeanData a continuación.
 
 ## Uso de LeanData para la coincidencia de cliente potencial con cuenta {#using-leandata-for-lead-to-account-matching}
 
-Una vez que el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/) haya habilitado LeanData en tu cuenta, sigue los pasos a continuación para configurarla.
+Una vez que el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es) haya habilitado LeanData en tu cuenta, sigue los pasos a continuación para configurarla.
 
 1. En Salesforce, haga clic en **[!UICONTROL Configurar inicio]** en la barra de navegación izquierda.
 

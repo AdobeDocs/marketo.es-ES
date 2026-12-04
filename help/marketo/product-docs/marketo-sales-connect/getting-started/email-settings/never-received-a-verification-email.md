@@ -22,4 +22,4 @@ ht-degree: 16%
 
 En primer lugar, asegúrese de que no esté en la carpeta de correo no deseado.
 
-Si no encuentra el correo electrónico, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/).
+Si no encuentra el correo electrónico, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).

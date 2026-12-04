@@ -32,7 +32,7 @@ La función Seminarios web interactivos es la plataforma integrada para seminari
 
 >[!IMPORTANT]
 >
->Los seminarios web interactivos con tecnología de Adobe Connect son una función que se integra directamente en Adobe Connect. El uso de los seminarios web interactivos estará sujeto a términos y condiciones adicionales. Revise su contrato o [comuníquese con Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} para obtener información sobre los términos y condiciones adicionales.
+>Los seminarios web interactivos con tecnología de Adobe Connect son una función que se integra directamente en Adobe Connect. El uso de los seminarios web interactivos estará sujeto a términos y condiciones adicionales. Revise su contrato o [comuníquese con Adobe](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"} para obtener información sobre los términos y condiciones adicionales.
 
 ## ¿Qué son los seminarios web interactivos? {#what-is-interactive-webinars}
 

@@ -21,7 +21,7 @@ ht-degree: 0%
 ---
 # Instalar el complemento de Marketo para [!DNL Outlook] con una clave de empresa {#install-the-marketo-add-in-for-outlook-with-an-enterprise-key}
 
-Muchas veces, los representantes de ventas no tienen privilegios administrativos en sus portátiles, y sus equipos de TI son responsables de instalar todo el software de forma remota. El complemento de Marketo para Outlook se puede instalar de esta manera con la clave de empresa, que se encuentra en la sección Sales Insight del Administrador. Si no ve el botón Ver clave de empresa, póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/) para habilitarlo.
+Muchas veces, los representantes de ventas no tienen privilegios administrativos en sus portátiles, y sus equipos de TI son responsables de instalar todo el software de forma remota. El complemento de Marketo para Outlook se puede instalar de esta manera con la clave de empresa, que se encuentra en la sección Sales Insight del Administrador. Si no ve el botón Ver clave de empresa, póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es) para habilitarlo.
 
 >[!PREREQUISITES]
 >

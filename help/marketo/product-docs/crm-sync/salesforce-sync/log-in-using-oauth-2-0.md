@@ -85,7 +85,7 @@ Salesforce utiliza el protocolo OAuth para permitir a los usuarios de aplicacion
 >* El usuario de sincronización de Marketo debe crearse en Salesforce.
 >* Los bloqueadores de elementos emergentes están deshabilitados.
 >* La aplicación conectada se ha creado y la [!UICONTROL clave del consumidor] y el [!UICONTROL secreto del consumidor] están disponibles para su uso.
->* Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/en/support) para habilitar las siguientes funciones: Habilitar OAuth para la sincronización de SFDC, Requerir secreto para Actualizar flujo de token y Clave de revisión para intercambio de código (PKCE).
+>* Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/es/support) para habilitar las siguientes funciones: Habilitar OAuth para la sincronización de SFDC, Requerir secreto para Actualizar flujo de token y Clave de revisión para intercambio de código (PKCE).
 
 >[!CAUTION]
 >
@@ -105,7 +105,7 @@ Salesforce utiliza el protocolo OAuth para permitir a los usuarios de aplicacion
 
    >[!CAUTION]
    >
-   >Si ve los campos Nombre de usuario/Contraseña/Token y no un botón &quot;Iniciar sesión con Salesforce&quot;, su suscripción a Marketo estará habilitada para la autenticación básica. Consulte [Configurar Marketo con autenticación básica](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}. Una vez que la sincronización comienza con un conjunto de credenciales, no se cambia de credenciales de Salesforce ni de suscripción. Para que Oauth 2.0 esté configurado para la autenticación de Salesforce, comuníquese con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+   >Si ve los campos Nombre de usuario/Contraseña/Token y no un botón &quot;Iniciar sesión con Salesforce&quot;, su suscripción a Marketo estará habilitada para la autenticación básica. Consulte [Configurar Marketo con autenticación básica](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}. Una vez que la sincronización comienza con un conjunto de credenciales, no se cambia de credenciales de Salesforce ni de suscripción. Para que Oauth 2.0 esté configurado para la autenticación de Salesforce, comuníquese con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"}.
 
 1. Se mostrará una ventana emergente con la página de inicio de sesión de Salesforce. Introduzca sus credenciales de &quot;Usuario de sincronización de Marketo&quot; e inicie sesión.
 

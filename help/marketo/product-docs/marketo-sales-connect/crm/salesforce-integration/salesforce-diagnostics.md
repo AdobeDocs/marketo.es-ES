@@ -65,7 +65,7 @@ Autenticación de **categoría:**
 **Categoría:** Otro
 **El mensaje:** no puede hacer referencia al posible cliente convertido
 **Qué está sucediendo:** Estamos intentando iniciar sesión en un posible cliente convertido durante el Registro de actividades más recientes para contactos y posibles clientes. También he visto un par de estos para lanzamientos.
-**Pasos para solucionar problemas:** Informe de cualquier caso a nuestro [equipo de atención al cliente](https://experienceleague.adobe.com/support/v2/).
+**Pasos para solucionar problemas:** Informe de cualquier caso a nuestro [equipo de atención al cliente](https://experienceleague.adobe.com/support/v2/?lang=es).
 
 <br> 
 

@@ -37,4 +37,4 @@ Siga estos sencillos pasos para deshabilitar la sincronización de [!DNL MS Dyna
 
    >[!NOTE]
    >
-   >Si no ves un botón [!UICONTROL Deshabilitar sincronización] en tu instancia, ponte en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/).
+   >Si no ves un botón [!UICONTROL Deshabilitar sincronización] en tu instancia, ponte en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).

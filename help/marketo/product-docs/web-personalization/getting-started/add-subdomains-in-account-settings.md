@@ -49,4 +49,4 @@ Así se agregan subdominios a los dominios principales en [!UICONTROL Configurac
 
    >[!NOTE]
    >
-   >Si deseas agregar los dominios _primary_ a tu cuenta, ponte en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/).
+   >Si deseas agregar los dominios _primary_ a tu cuenta, ponte en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).

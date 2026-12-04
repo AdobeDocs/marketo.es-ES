@@ -47,7 +47,7 @@ Email Designer ofrece una alternativa moderna al antiguo editor de correo electr
 
 +++Cómo acceder al diseñador de correo electrónico.
 
-Para acceder al Designer de correo electrónico, su suscripción a Marketo Engage debe migrarse al [Sistema Identity Management de Adobe (IMS)](https://experienceleague.adobe.com/es/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si el suyo aún no se ha migrado, comuníquese con el equipo de cuenta de Adobe (su administrador de cuentas) o con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/).
+Para acceder al Designer de correo electrónico, su suscripción a Marketo Engage debe migrarse al [Sistema Identity Management de Adobe (IMS)](https://experienceleague.adobe.com/es/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si el suyo aún no se ha migrado, comuníquese con el equipo de cuenta de Adobe (su administrador de cuentas) o con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es).
 
 ### Añadir usuarios {#add-users}
 

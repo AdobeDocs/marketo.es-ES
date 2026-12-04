@@ -36,7 +36,7 @@ ht-degree: 5%
 >
 >* Como déclencheur, no como filtro
 >
->Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/) para que se habiliten los Déclencheur de cambio de objeto personalizado.
+>Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es) para que se habiliten los Déclencheur de cambio de objeto personalizado.
 
 En la lista inteligente de una campaña inteligente, puede almacenar en déclencheur una acción de flujo cuando se agrega un objeto personalizado a una persona o compañía. También puede crear una lista inteligente que use _change_ en un objeto personalizado como déclencheur. Por ejemplo, utilícelo para enviar un correo electrónico cuando se actualice un nombre de curso.
 

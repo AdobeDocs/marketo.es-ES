@@ -51,8 +51,8 @@ Para maximizar la capacidad de entrega a largo plazo, los consultores de capacid
 
 >[!TIP]
 >
->Mantenga la base de datos limpia para mantener la capacidad de envío alta. [Adobe requiere](https://www.adobe.com/legal/terms/aup.html) que los clientes solo envíen comunicaciones de marketing a las personas que hayan elegido o solicitado recibir correo electrónico. No enviar correos electrónicos no solicitados.
+>Mantenga la base de datos limpia para mantener la capacidad de envío alta. [Adobe requiere](https://www.adobe.com/es/legal/terms/aup.html) que los clientes solo envíen comunicaciones de marketing a las personas que hayan elegido o solicitado recibir correo electrónico. No enviar correos electrónicos no solicitados.
 
 >[!CAUTION]
 >
->Si observa un número elevado de rechazos o cualquier otro problema, póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/). Para obtener una asistencia más centrada, con el fin de obtener información sobre cómo mantener una base de datos limpia y aumentar la participación con su programa, se puede contratar a los consultores de capacidad de envío de correo electrónico de Marketo para un paquete de servicios personalizados.
+>Si observa un número elevado de rechazos o cualquier otro problema, póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es). Para obtener una asistencia más centrada, con el fin de obtener información sobre cómo mantener una base de datos limpia y aumentar la participación con su programa, se puede contratar a los consultores de capacidad de envío de correo electrónico de Marketo para un paquete de servicios personalizados.

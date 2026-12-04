@@ -26,4 +26,4 @@ Si recibe un &quot;Error inesperado&quot; en Gmail al intentar enviar un correo 
 
 1. Después de desconectarse, haga clic en **[!UICONTROL Conectarse a Google]**.
 
-   Una vez que vuelva a conectarse, vuelva a Gmail y actualice la página e intente enviar el correo electrónico de nuevo. Si sigue sin funcionar, [envíe un ticket](https://experienceleague.adobe.com/support/v2/) a nuestro equipo de atención al cliente.
+   Una vez que vuelva a conectarse, vuelva a Gmail y actualice la página e intente enviar el correo electrónico de nuevo. Si sigue sin funcionar, [envíe un ticket](https://experienceleague.adobe.com/support/v2/?lang=es) a nuestro equipo de atención al cliente.

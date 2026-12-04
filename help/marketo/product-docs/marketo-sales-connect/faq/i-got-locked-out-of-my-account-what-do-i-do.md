@@ -18,4 +18,4 @@ ht-degree: 29%
 ---
 # No puedo acceder a mi cuenta. ¿Qué debo hacer? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-Si supera el número de intentos de inicio de sesión, se le bloqueará la cuenta. Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/#) para obtener ayuda y desbloquearlo.
+Si supera el número de intentos de inicio de sesión, se le bloqueará la cuenta. Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es#) para obtener ayuda y desbloquearlo.

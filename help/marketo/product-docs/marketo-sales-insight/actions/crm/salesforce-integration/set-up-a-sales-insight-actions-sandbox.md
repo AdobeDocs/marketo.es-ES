@@ -75,7 +75,7 @@ Las acciones requieren que active primero una nueva instancia con un usuario de 
 
 ## Solicite que la instancia de acciones se convierta para que sea compatible con la zona protegida de Salesforce {#request-your-actions-instance-be-converted}
 
-1. Póngase en contacto con el [Soporte técnico de Marketo Engage](https://experienceleague.adobe.com/support/v2/){target="_blank"} para solicitar que su nueva instancia de acciones de Sales Insight se configure para que sea compatible con la zona protegida de Salesforce.
+1. Póngase en contacto con el [Soporte técnico de Marketo Engage](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"} para solicitar que su nueva instancia de acciones de Sales Insight se configure para que sea compatible con la zona protegida de Salesforce.
 
 1. Pruebe que todo está configurado correctamente intentando iniciar sesión con el botón &quot;Iniciar sesión con Salesforce&quot; de la página toutapp.com/login.
 

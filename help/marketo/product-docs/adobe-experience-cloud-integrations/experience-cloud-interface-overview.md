@@ -70,7 +70,7 @@ Haga clic en el icono de perfil para cambiar el idioma u otras preferencias de A
 
 **No puedo iniciar sesión en [!DNL Marketo Engage] mediante la interfaz de Experience Cloud. ¿Cuál podría ser el problema?**
 
-Si puede iniciar sesión en Adobe Experience Cloud, pero luego ve el error “No se pudo cargar la página”, el problema podría estar del lado de [!DNL Marketo Engage]. Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/) para obtener ayuda.
+Si puede iniciar sesión en Adobe Experience Cloud, pero luego ve el error “No se pudo cargar la página”, el problema podría estar del lado de [!DNL Marketo Engage]. Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es) para obtener ayuda.
 
 **¿Dónde están el historial del usuario, la búsqueda global, las notificaciones de Marketo y la bandeja de tareas?**
 

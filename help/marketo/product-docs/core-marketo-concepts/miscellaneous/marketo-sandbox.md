@@ -49,7 +49,7 @@ No se puede sincronizar una zona protegida de Marketo con su CRM normal si ya es
 
 ## Copia de instancia {#instance-copy}
 
-Puede enviar un caso de asistencia técnica solicitando una copia de instancia única para rellenar el espacio aislado. Sin embargo, la copia de instancia no llevará _todo_. Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/) para obtener más detalles.
+Puede enviar un caso de asistencia técnica solicitando una copia de instancia única para rellenar el espacio aislado. Sin embargo, la copia de instancia no llevará _todo_. Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es) para obtener más detalles.
 
 >[!NOTE]
 >

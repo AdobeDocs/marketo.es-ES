@@ -85,7 +85,7 @@ Por ejemplo:
 
 Notifique a su equipo de marketing cuando haya completado este proceso.
 
-`4` **Póngase en contacto con [Asistencia de Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} para iniciar el proceso de aprovisionamiento de un certificado SSL.**
+`4` **Póngase en contacto con [Asistencia de Adobe](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"} para iniciar el proceso de aprovisionamiento de un certificado SSL.**
 
 Este proceso puede tardar hasta tres días hábiles en completarse.
 
@@ -295,7 +295,7 @@ Existen dos tipos de alineación para DMARC: alineación DKIM y alineación SPF.
 
   * Configurar DMARC para el dominio de ruta de retorno de marca
 
-* Si está enviando correo desde Marketo Engage a través de una IP dedicada y aún no ha implementado una ruta de retorno de marca, o no está seguro de haberlo hecho, abra un ticket con [Soporte técnico de Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
+* Si está enviando correo desde Marketo Engage a través de una IP dedicada y aún no ha implementado una ruta de retorno de marca, o no está seguro de haberlo hecho, abra un ticket con [Soporte técnico de Adobe](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"}.
 
 * Si está enviando correo desde Marketo Engage a través de un grupo compartido de IP, puede ver si cumple los requisitos para obtener IP de confianza al [solicitar aquí](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html?lang=es){target="_blank"}. La ruta de retorno de marca se ofrece de forma gratuita a quienes realizan los envíos desde direcciones IP de confianza de Marketo Engage. Si ha recibido la aprobación para este programa, póngase en contacto con el soporte técnico de Adobe para configurar la ruta de retorno de marca.
 

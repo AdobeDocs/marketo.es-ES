@@ -35,7 +35,7 @@ Siga los pasos a continuación para editar las asignaciones de partición de per
 
 >[!CAUTION]
 >
->Los espacios de trabajo y las particiones de persona pueden ser complejos. Póngase en contacto con el [soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"} para obtener ayuda con la configuración.
+>Los espacios de trabajo y las particiones de persona pueden ser complejos. Póngase en contacto con el [soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/?lang=es){target="_blank"} para obtener ayuda con la configuración.
 
 1. En Mi Marketo, haz clic en **[!UICONTROL Administrador]**.
 

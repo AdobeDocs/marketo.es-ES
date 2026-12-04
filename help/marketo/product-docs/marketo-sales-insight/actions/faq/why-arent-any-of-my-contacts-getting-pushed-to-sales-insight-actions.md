@@ -17,4 +17,4 @@ ht-degree: 13%
 ---
 # ¿Por qué no se inserta ninguno de mis contactos en [!DNL Sales Insight Actions]? {#why-arent-any-of-my-contacts-getting-pushed-to-sales-insight-actions}
 
-Si no se insertaron contactos, es posible que tenga una conexión [!DNL Salesforce] no válida. Ve a tu [[!DNL Salesforce] configuración](https://toutapp.com/login) y desconéctate y vuelve a conectarte. Espere unos 20 minutos para que se restablezca completamente. Si sigue siendo cero después de eso, [envíe un caso](https://experienceleague.adobe.com/support/v2/#) al Soporte técnico de Marketo.
+Si no se insertaron contactos, es posible que tenga una conexión [!DNL Salesforce] no válida. Ve a tu [[!DNL Salesforce] configuración](https://toutapp.com/login) y desconéctate y vuelve a conectarte. Espere unos 20 minutos para que se restablezca completamente. Si sigue siendo cero después de eso, [envíe un caso](https://experienceleague.adobe.com/support/v2/?lang=es#) al Soporte técnico de Marketo.
