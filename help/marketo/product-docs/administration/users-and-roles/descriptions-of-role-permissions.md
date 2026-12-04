@@ -47,10 +47,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e8a199f7105f301b7328def28ea172da00285da9
+source-git-commit: b7516e5be62107018699918237adcb7777f71777
 workflow-type: tm+mt
-source-wordcount: '1338'
-ht-degree: 18%
+source-wordcount: '1384'
+ht-degree: 19%
 ---
 # Descripciones de los permisos de funciones {#descriptions-of-role-permissions}
 
@@ -113,7 +113,10 @@ Vea y realice cambios en la configuración en la sección Mi cuenta de Admin.
 
 Otorga a los usuarios con la **API solamente** **función** acceso a las API individuales que se enumeran a continuación.
 
+* Acceso a API de administración de usuarios
+* Activar campaña
 * Aprobar recursos
+* Desactivar campaña
 * Ejecutar campaña
 * Actividad de solo lectura
 * Metadatos de la actividad de solo lectura
@@ -121,9 +124,13 @@ Otorga a los usuarios con la **API solamente** **función** acceso a las API ind
 * Campaña de solo lectura
 * Compañía de solo lectura
 * Objeto personalizado de solo lectura
-* Persona de solo lectura
+* Tipo de objeto personalizado de solo lectura
 * Cuenta nombrada de solo lectura
+* Lista de cuentas nombradas de solo lectura
 * Oportunidad de solo lectura
+* Persona de solo lectura
+* Métricas de solo lectura de Platform Insight
+* Reglas de redireccionamiento de solo lectura
 * Persona de ventas de solo lectura
 * Actividad de solo escritura
 * Metadatos de la actividad de escritura y lectura
@@ -131,10 +138,14 @@ Otorga a los usuarios con la **API solamente** **función** acceso a las API ind
 * Campaña habilitada para lectura y escritura
 * Compañía habilitada para lectura y escritura
 * Objeto personalizado habilitado para lectura y escritura
-* Persona de escritura-lectura
 * Cuenta nombrada de lectura y escritura
+* Lista de cuentas nombradas habilitadas para lectura y escritura
 * Oportunidad habilitada para lectura y escritura
+* Persona de escritura-lectura
+* Reglas de redireccionamiento de lectura y escritura
 * Persona de ventas habilitada para lectura y escritura
+* Campo personalizado de esquema de Lectura-Escritura
+* Campo estándar de esquema de lectura-escritura
 
 ## Acceder a Análisis {#access-analytics}
 
