@@ -11,11 +11,11 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '77'
-ht-degree: 28%
+source-wordcount: '74'
+ht-degree: 29%
 ---
 # No puedo acceder a mi cuenta. ¿Qué debo hacer? {#i-got-locked-out-of-my-account-what-do-i-do}
 
-Si supera el número de intentos de inicio de sesión, se le bloqueará la cuenta. Póngase en contacto con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support#) para obtener ayuda y desbloquearlo.
+Si supera el número de intentos de inicio de sesión, se le bloqueará la cuenta. Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/#) para obtener ayuda y desbloquearlo.

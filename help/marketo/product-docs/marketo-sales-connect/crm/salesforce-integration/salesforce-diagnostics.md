@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1369'
+source-wordcount: '1366'
 ht-degree: 0%
 ---
 # [!DNL Salesforce] diagnósticos {#salesforce-diagnostics}
@@ -65,7 +65,7 @@ Autenticación de **categoría:**
 **Categoría:** Otro
 **El mensaje:** no puede hacer referencia al posible cliente convertido
 **Qué está sucediendo:** Estamos intentando iniciar sesión en un posible cliente convertido durante el Registro de actividades más recientes para contactos y posibles clientes. También he visto un par de estos para lanzamientos.
-**Pasos para solucionar problemas:** Informe de cualquier caso a nuestro [equipo de atención al cliente](https://nation.marketo.com/t5/Support/ct-p/Support).
+**Pasos para solucionar problemas:** Informe de cualquier caso a nuestro [equipo de atención al cliente](https://experienceleague.adobe.com/support/v2/).
 
 <br> 
 

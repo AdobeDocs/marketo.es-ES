@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 4%
+source-wordcount: '509'
+ht-degree: 1%
 ---
 # Coincidencia de cliente potencial con cuenta {#lead-to-account-matching}
 
@@ -58,11 +58,11 @@ Dado que la coincidencia de cliente potencial con cuenta de Marketo es una carac
 
 >[!NOTE]
 >
->Si utiliza LeanData en Salesforce para realizar la coincidencia de cliente potencial con cuenta, Marketo tiene una integración que sincronizará esas coincidencias con la instancia de Marketo. Para habilitar esa función, comuníquese con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support). Aprenda a configurar LeanData a continuación.
+>Si utiliza LeanData en Salesforce para realizar la coincidencia de cliente potencial con cuenta, Marketo tiene una integración que sincronizará esas coincidencias con la instancia de Marketo. Para habilitar esa función, comuníquese con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/). Aprenda a configurar LeanData a continuación.
 
 ## Uso de LeanData para la coincidencia de cliente potencial con cuenta {#using-leandata-for-lead-to-account-matching}
 
-Una vez que el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support) haya habilitado LeanData en tu cuenta, sigue los pasos a continuación para configurarla.
+Una vez que el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/) haya habilitado LeanData en tu cuenta, sigue los pasos a continuación para configurarla.
 
 1. En Salesforce, haga clic en **[!UICONTROL Configurar inicio]** en la barra de navegación izquierda.
 
@@ -70,7 +70,7 @@ Una vez que el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Suppo
 
 1. Busque y seleccione el perfil **Marketo Sync**.
 
-1. Desplácese hacia abajo hasta la sección Seguridad de nivel de campo y busque el objeto Posible cliente. Seleccione **[!UICONTROL Ver]**.
+1. Desplácese hacia abajo hasta la sección Seguridad de nivel de campo y busque el objeto Posible cliente. Select **[!UICONTROL Ver]**.
 
 1. Para el nombre de campo &quot;Cuenta coincidente de creación de informes&quot;, asegúrese de que la casilla de verificación de la columna **[!UICONTROL Acceso de lectura]** esté seleccionada.
 
@@ -78,7 +78,7 @@ Una vez que el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Suppo
 
    ![](assets/lead-to-account-matching-1.png)
 
-1. Seleccione **[!UICONTROL Administración de campos]**.
+1. Select **[!UICONTROL Administración de campos]**.
 
    ![](assets/lead-to-account-matching-2.png)
 

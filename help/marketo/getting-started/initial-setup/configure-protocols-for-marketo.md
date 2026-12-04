@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '2192'
-ht-degree: 83%
+source-wordcount: '2186'
+ht-degree: 82%
 ---
 # Configurar protocolos de Marketo Engage{#configure-protocols-for-marketo-engage}
 
@@ -85,7 +85,7 @@ Por ejemplo:
 
 Notifique a su equipo de marketing cuando haya completado este proceso.
 
-`4` **Póngase en contacto con [Asistencia de Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} para iniciar el proceso de aprovisionamiento de un certificado SSL.**
+`4` **Póngase en contacto con [Asistencia de Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"} para iniciar el proceso de aprovisionamiento de un certificado SSL.**
 
 Este proceso puede tardar hasta tres días hábiles en completarse.
 
@@ -295,7 +295,7 @@ Existen dos tipos de alineación para DMARC: alineación DKIM y alineación SPF.
 
   * Configurar DMARC para el dominio de ruta de retorno de marca
 
-* Si está enviando correo desde Marketo Engage a través de una IP dedicada y aún no ha implementado una ruta de retorno de marca, o no está seguro de haberlo hecho, abra un ticket con [Soporte técnico de Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* Si está enviando correo desde Marketo Engage a través de una IP dedicada y aún no ha implementado una ruta de retorno de marca, o no está seguro de haberlo hecho, abra un ticket con [Soporte técnico de Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 * Si está enviando correo desde Marketo Engage a través de un grupo compartido de IP, puede ver si cumple los requisitos para obtener IP de confianza al [solicitar aquí](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html?lang=es){target="_blank"}. La ruta de retorno de marca se ofrece de forma gratuita a quienes realizan los envíos desde direcciones IP de confianza de Marketo Engage. Si ha recibido la aprobación para este programa, póngase en contacto con el soporte técnico de Adobe para configurar la ruta de retorno de marca.
 

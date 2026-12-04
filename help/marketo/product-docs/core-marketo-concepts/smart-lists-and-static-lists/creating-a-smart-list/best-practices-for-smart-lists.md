@@ -25,10 +25,10 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '592'
-ht-degree: 2%
+source-wordcount: '589'
+ht-degree: 1%
 ---
 # Prácticas recomendadas para listas inteligentes {#best-practices-for-smart-lists}
 
@@ -40,7 +40,7 @@ Para que sea más fácil trabajar con ellos y optimizar el rendimiento, se propo
 >
 >**Cada usuario de Marketo Engage es diferente.** Cuanto mayor sea la base de datos, más se procesa. Cuantas más actividades haya almacenado, más tardará en buscarlas.
 >
->Si está experimentando lentitud, pruebe las sugerencias a continuación. Si el problema continúa, comuníquese con [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}.
+>Si está experimentando lentitud, pruebe las sugerencias a continuación. Si el problema continúa, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/){target="_blank"}.
 
 1. **Limitar historial -** Los filtros de historial (también conocidos como filtros de actividad) se encuentran entre las operaciones que consumen más tiempo y recursos. Si debe utilizarlos, intente limitar el intervalo de fechas al más corto posible, lo que reduciría el conjunto de datos en el que se pueden buscar. Además, los intervalos de fechas no sustituyen a los períodos de retención. Ejemplo: Si la actividad que está consultando tiene un período de retención de 90 días y elige &quot;últimos 100 días&quot;, solo se devolverán los resultados de los últimos 90 días. Los períodos de retención de actividades [se pueden encontrar aquí](https://nation.marketo.com/t5/knowledgebase/marketo-activities-data-retention-policy/ta-p/251480){target="_blank"}.
 1. **Limitar listas inteligentes anidadas -** Al crear una nueva lista inteligente, limite la cantidad de filtros de &quot;Miembro de lista inteligente&quot; utilizados. Esto se denomina anidar listas inteligentes y cada lista inteligente a la que se haga referencia aumentará el tiempo de procesamiento. En su lugar, haga referencia a listas estáticas o utilice [segmentation](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md){target="_blank"}.

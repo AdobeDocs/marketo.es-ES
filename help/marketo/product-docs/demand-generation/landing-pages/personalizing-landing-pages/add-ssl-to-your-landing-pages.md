@@ -16,10 +16,10 @@ feature_v2:
 subfeature_v2:
   - id: edda586e-0147-48f2-b791-992622a00783
     internal-label: Landing pages
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '875'
-ht-degree: 14%
+source-wordcount: '863'
+ht-degree: 11%
 ---
 # Añadir SSL a sus páginas de destino {#add-ssl-to-your-landing-pages}
 
@@ -41,11 +41,11 @@ Agregue automáticamente SSL para todos los alias de dominio que cree como parte
 
    ![](assets/add-ssl-to-your-landing-pages-1.png)
 
-1. Seleccione **Páginas de aterrizaje** del árbol. En la ficha **Reglas**, haga clic en la lista desplegable **Nuevo** y seleccione **Nuevo alias de dominio**.
+1. Select **Páginas de aterrizaje** del árbol. En la ficha **Reglas**, haga clic en la lista desplegable **Nuevo** y seleccione **Nuevo alias de dominio**.
 
    ![](assets/add-ssl-to-your-landing-pages-2.png)
 
-1. Escriba su _alias de dominio_ y _página predeterminada_. Seleccione la casilla de verificación **Generar certificado SSL**. Haga clic en **Crear** cuando haya terminado.
+1. Escriba su _alias de dominio_ y _página predeterminada_. Select marcó la casilla de verificación **Generar certificado SSL**. Haga clic en **Crear** cuando haya terminado.
 
    ![](assets/add-ssl-to-your-landing-pages-3.png)
 
@@ -63,7 +63,7 @@ Siga los pasos a continuación para habilitar SSL para su dominio predeterminado
    >
    >Si lo desea, también puede modificar el nombre de dominio aquí (se requiere un dominio válido).
 
-1. Seleccione la casilla de verificación &quot;Generar certificado SSL&quot; y haga clic en Guardar.
+1. Select la casilla de verificación &quot;Generar certificado SSL&quot; y haga clic en Guardar.
 
    ![](assets/add-ssl-to-your-landing-pages-5.png)
 
@@ -79,7 +79,7 @@ Siga estos pasos para habilitar SSL para los alias de dominio existentes.
 
 1. En la página, seleccione la ficha **[!UICONTROL Reglas]** en la parte superior.
 
-1. Seleccione la fila de alias de dominio que desee editar y haga clic en **[!UICONTROL Agregar SSL]** en la parte superior.
+1. Select la fila de alias de dominio que desea editar y haga clic en **[!UICONTROL Agregar SSL]** en la parte superior.
 
    ![Área de administración - Integración > Páginas de aterrizaje - pestaña Reglas - seleccionar alias de dominio](./assets/admin-landing-pages-rules-add-ssl.png){width="800" zoomable="yes"}
 
@@ -123,16 +123,16 @@ A continuación, encontrará mensajes de error que puede recibir junto con sus d
   </tr>
   <tr>
     <td><i>Error inesperado al crear un dominio. Póngase en contacto con Soporte para obtener ayuda.</i></td>
-    <td>Se ha producido un error inesperado. Recopile registros y detalles del error y envíe el problema al <a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Soporte técnico de Marketo</a>.</td>
+    <td>Se ha producido un error inesperado. Recopile registros y detalles del error y envíe el problema al <a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Soporte técnico de Marketo</a>.</td>
   </tr>
 </tbody></table>
 
 ## Cosas que hay que tener en cuenta {#things-to-note}
 
-* **Asignación de DNS para dominio en Marketo Engage**: antes de agregar dominios en la interfaz de usuario, debe [asignar CNAME a un dominio proporcionado por Marketo](https://experienceleague.adobe.com/es/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
+* **Asignación de DNS para dominio en Marketo Engage**: antes de agregar dominios en la interfaz de usuario, debe [asignar CNAME a un dominio proporcionado por Marketo](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}.
 
-* **SSL personalizados**: Si necesita un SSL personalizado, envíe un [ticket de asistencia](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}. No utilice la casilla de verificación de autoservicio para la creación SSL.
+* **SSL personalizados**: Si necesita un SSL personalizado, envíe un [ticket de asistencia](https://experienceleague.adobe.com/support/v2/){target="_blank"}. No utilice la casilla de verificación de autoservicio para la creación SSL.
 
-* **SSL preexistentes**: Al agregar un dominio, el sistema comprueba los SSL preexistentes, que pueden haberse creado manualmente anteriormente. Si encuentra esta validación, cree su dominio sin seleccionar la creación de SSL y los conectaremos por usted. [Póngase en contacto con el equipo de atención al cliente](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} para obtener más detalles u opciones.
+* **SSL preexistentes**: Al agregar un dominio, el sistema comprueba los SSL preexistentes, que pueden haberse creado manualmente anteriormente. Si encuentra esta validación, cree su dominio sin seleccionar la creación de SSL y los conectaremos por usted. [Póngase en contacto con el equipo de atención al cliente](https://experienceleague.adobe.com/support/v2/){target="_blank"} para obtener más detalles u opciones.
 
-* **Eliminación de dominios**: Al eliminar automáticamente un dominio **no** se elimina el certificado SSL. Esta protección evita los errores de usuario que hacen que un sitio web no tenga certificados SSL. Si desea quitar los certificados SSL, [póngase en contacto con el soporte técnico](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}.
+* **Eliminación de dominios**: Al eliminar automáticamente un dominio **no** se elimina el certificado SSL. Esta protección evita los errores de usuario que hacen que un sitio web no tenga certificados SSL. Si desea quitar los certificados SSL, [póngase en contacto con el soporte técnico](https://experienceleague.adobe.com/support/v2/){target="_blank"}.

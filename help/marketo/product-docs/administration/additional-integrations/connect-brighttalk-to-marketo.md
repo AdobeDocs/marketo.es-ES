@@ -16,9 +16,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1890727c45729d801a123686fc3ffc102b76048e
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '322'
+source-wordcount: '290'
 ht-degree: 2%
 ---
 # Conectar [!DNL BrightTALK] a Marketo {#connect-brighttalk-to-marketo}
@@ -49,46 +49,40 @@ Aprenda a conectar el canal [!DNL BrightTALK] a la instancia de Marketo. Para el
 
 1. Vuelva al área **[!UICONTROL Administrador]**.
 
-   ![](assets/connect-brighttalk-to-marketo-1.png)
-
 1. En **[!UICONTROL Integración]**, haga clic en **[!UICONTROL LaunchPoint]**.
 
-   ![](assets/connect-brighttalk-to-marketo-2.png)
+   ![](assets/connect-brighttalk-to-marketo-1.png)
 
 1. Haga clic en el menú desplegable **[!UICONTROL Nuevo]** y seleccione **[!UICONTROL Nuevo servicio]**.
 
+   ![](assets/connect-brighttalk-to-marketo-2.png)
+
+1. Escriba un **[!UICONTROL Nombre para mostrar]** de su elección. Haga clic en el menú desplegable **[!UICONTROL Servicio]** y seleccione **[!UICONTROL Personalizado]**.
+
    ![](assets/connect-brighttalk-to-marketo-3.png)
-
-1. Escriba un **[!UICONTROL Nombre para mostrar]** de su elección. Haga clic en el menú desplegable **[!UICONTROL Servicio]** y seleccione **[!UICONTROL Personalizado]** (haga clic en _no_ y seleccione [!DNL BrightTALK]).
-
-   ![](assets/connect-brighttalk-to-marketo-4.png)
-
-   >[!CAUTION]
-   >
-   >Recuerde no seleccionar [!DNL BrightTALK] en la lista desplegable. Este campo se está eliminando y, si lo selecciona, podrían producirse problemas importantes con la integración de [!DNL Marketo/BrightTALK].
 
 1. Escriba una [!UICONTROL descripción] de su elección. Haga clic en el menú desplegable **[!UICONTROL Usuario solo de API]** y seleccione [!DNL BrightTALK API User] que creó durante el paso 5. Haga clic en **[!UICONTROL Crear]**.
 
-   ![](assets/connect-brighttalk-to-marketo-5.png)
+   ![](assets/connect-brighttalk-to-marketo-4.png)
 
 1. Haga clic en **[!UICONTROL Ver detalles]** para el servicio personalizado que acaba de crear.
 
+   ![](assets/connect-brighttalk-to-marketo-5.png)
+
+1. Copie y guarde **[!UICONTROL ID de cliente]** y **[!UICONTROL Secreto de cliente]**. Haga clic en **[!UICONTROL Cerrar]**.
+
    ![](assets/connect-brighttalk-to-marketo-6.png)
-
-1. Copie (y guarde) **[!UICONTROL ID de cliente]** y **[!UICONTROL Secreto de cliente]**. Haga clic en **[!UICONTROL Cerrar]**.
-
-   ![](assets/connect-brighttalk-to-marketo-7.png)
 
 1. En **[!UICONTROL Integración]**, seleccione **[!UICONTROL Servicios web]**.
 
+   ![](assets/connect-brighttalk-to-marketo-7.png)
+
+1. En **[!UICONTROL API de REST]**, copie y guarde el **[!UICONTROL extremo]** y la **[!UICONTROL identidad]**.
+
    ![](assets/connect-brighttalk-to-marketo-8.png)
-
-1. En **[!UICONTROL API de REST]**, copie (y guarde) el **[!UICONTROL extremo]** y la **[!UICONTROL identidad]**.
-
-   ![](assets/connect-brighttalk-to-marketo-9.png)
 
 ## Pasos adicionales en [!DNL BrightTALK] {#additional-steps-in-brighttalk}
 
-1. Vuelva a la pantalla de configuración del conector [!DNL BrightTALK] desde el paso 3 e introduzca las credenciales que guardó desde los pasos 12 y 14.
+1. Vuelva a la pantalla de configuración del conector [!DNL BrightTALK] desde el Paso 3 e introduzca todas las credenciales que copió y guardó.
 
 Una vez autenticadas las credenciales, ha conectado oficialmente [!DNL BrightTALK] a Marketo. El siguiente paso es determinar qué campos de datos desea sincronizar. Si necesita ayuda, comuníquese con la [asistencia técnica de BrightTALK](https://www.brighttalk.com/){target="_blank"}.

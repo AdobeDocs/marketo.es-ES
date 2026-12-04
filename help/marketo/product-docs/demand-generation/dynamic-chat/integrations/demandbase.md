@@ -13,13 +13,11 @@ feature_v2:
 subfeature_v2:
   - id: c942e9f6-ed06-481a-abdd-1195363d1452
     internal-label: Dynamic Chat
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 221
-ht-degree: 13%
-
+source-wordcount: '218'
+ht-degree: 10%
 ---
-
 # Demandbase {#demandbase}
 
 Los usuarios de Demandbase pueden utilizar los atributos de persona de Demandbase para la segmentación de diálogos, la promoción condicional de la marca y el enrutamiento personalizado en Dynamic Chat.
@@ -38,13 +36,13 @@ Los pasos siguientes se deben seguir _en su cuenta de Demandbase_.
 
 1. En el menú desplegable _Nombre de integración_, seleccione **Adobe Dynamic Chat**.
 
-1. Seleccione el botón de opción **Servidor**.
+1. Select el botón de opción **Lado del servidor**.
 
 1. Haga clic en **Crear**.
 
 1. Con el icono _copiar_, copie la cadena de token de API en la parte inferior de la página.
 
-1. Envíe un ticket con [Soporte técnico de Marketo](https://nation.marketo.com/t5/support/ct-p/Support) y proporcione la cadena de token de API para activar la integración con Demandbase.
+1. Envíe un ticket con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/) y proporcione la cadena de token de API para activar la integración con Demandbase.
 
 >[!NOTE]
 >

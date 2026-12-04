@@ -17,13 +17,11 @@ feature_v2:
 subfeature_v2:
   - id: d1956f52-ecfd-4e01-8941-47af238acb0d
     internal-label: Help center
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 312
-ht-degree: 55%
-
+source-wordcount: '309'
+ht-degree: 53%
 ---
-
 # Información general sobre la interfaz de Adobe Experience Cloud {#adobe-experience-cloud-interface-overview}
 
 La interfaz de Adobe Experience Cloud armoniza la apariencia y la usabilidad de las aplicaciones y servicios de Adobe Experience Cloud. Pero, es más que un nuevo diseño. Es una aplicación de una sola página que ofrece la experiencia del usuario en una sola instancia.
@@ -32,7 +30,7 @@ La interfaz de Adobe Experience Cloud armoniza la apariencia y la usabilidad de 
 
 Si aún no inició sesión en un producto de Adobe Experience Cloud, inicie sesión directamente en [!DNL Marketo Engage] aquí: [https://experience.adobe.com/marketo-engage](https://experience.adobe.com/marketo-engage).
 
-Si _ya ha iniciado sesión en un producto de Adobe Experience Cloud, haga clic en el icono de menú y seleccione **[!DNL Marketo Engage]**._
+Si _ya_ ha iniciado sesión en un producto de Adobe Experience Cloud, haga clic en el icono del menú y seleccione **[!DNL Marketo Engage]**.
 
 ![](assets/unified-shell-overview-1.png)
 
@@ -72,7 +70,7 @@ Haga clic en el icono de perfil para cambiar el idioma u otras preferencias de A
 
 **No puedo iniciar sesión en [!DNL Marketo Engage] mediante la interfaz de Experience Cloud. ¿Cuál podría ser el problema?**
 
-Si puede iniciar sesión en Adobe Experience Cloud, pero luego ve el error “No se pudo cargar la página”, el problema podría estar del lado de [!DNL Marketo Engage]. Póngase en contacto con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/support/ct-p/Support) para obtener ayuda.
+Si puede iniciar sesión en Adobe Experience Cloud, pero luego ve el error “No se pudo cargar la página”, el problema podría estar del lado de [!DNL Marketo Engage]. Póngase en contacto con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/) para obtener ayuda.
 
 **¿Dónde están el historial del usuario, la búsqueda global, las notificaciones de Marketo y la bandeja de tareas?**
 

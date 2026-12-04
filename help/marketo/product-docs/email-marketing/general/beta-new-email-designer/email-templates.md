@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1786'
+source-wordcount: '1783'
 ht-degree: 4%
 ---
 # Plantillas de correo electrónico {#email-templates}
@@ -44,7 +44,7 @@ Para un proceso de diseño acelerado y mejorado, puede crear plantillas de corre
 
 >[!PREREQUISITES]
 >
->Para acceder al nuevo diseñador de correo electrónico, la suscripción de Marketo Engage debe migrarse al [Sistema Identity Management de Adobe (IMS)](https://experienceleague.adobe.com/es/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si el suyo aún no se ha actualizado y desea solicitar que se agilice, póngase en contacto con el equipo de cuentas de Adobe (su administrador de cuentas) o con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/support/ct-p/Support).
+>Para acceder al nuevo diseñador de correo electrónico, la suscripción de Marketo Engage debe migrarse al [Sistema Identity Management de Adobe (IMS)](https://experienceleague.adobe.com/es/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview). Si el suyo aún no se ha actualizado y desea solicitar que se agilice, póngase en contacto con el equipo de cuentas de Adobe (su administrador de cuentas) o con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/).
 
 >[!NOTE]
 >
@@ -130,7 +130,7 @@ Elija una de las plantillas listas para usar para empezar con su diseño de plan
 
 1. La pestaña Plantillas de muestra está abierta de forma predeterminada.
 
-1. Seleccione la plantilla que desee utilizar.
+1. Select la plantilla que desea utilizar.
 
    ![](assets/sample-templates-1.png)
 
@@ -160,7 +160,7 @@ Elija una de las plantillas listas para usar para empezar con su diseño de plan
 
    >[!TIP]
    >
-   >Seleccione el componente de columna n:n para definir el número de columnas que desee (entre tres y 10). También puede definir el ancho de cada columna moviendo las flechas debajo de la columna.
+   >Select el componente de columna n:n para definir el número de columnas que elija (entre tres y 10). También puede definir el ancho de cada columna moviendo las flechas debajo de la columna.
 
    ![](assets/add-structure-and-content-1.png)
 
@@ -192,7 +192,7 @@ Agregue imágenes que estén almacenadas en la sección [Imágenes y archivos](/
 
    >[!NOTE]
    >
-   >Para reemplazar una imagen existente, selecciónela y haga clic en **Seleccionar un recurso** en la pestaña Configuración a la derecha.
+   >Para reemplazar una imagen existente, selecciónela y luego haga clic en **Select y un recurso** en la pestaña Configuración a la derecha.
 
 ### Capas, configuración y estilos {#layers-settings-styles}
 
@@ -202,9 +202,9 @@ Abra el árbol de navegación para acceder a estructuras específicas y a sus co
 
 En el ejemplo siguiente se describen los pasos para ajustar el relleno y la alineación vertical dentro de un componente de estructura compuesto por columnas.
 
-1. Seleccione la columna en el componente de estructura directamente en el lienzo o mediante el _árbol de navegación_ que se muestra a la izquierda.
+1. Select muestra la columna en el componente de estructura directamente en el lienzo o mediante el _árbol de navegación_ que se muestra a la izquierda.
 
-1. En la barra de herramientas de la columna, haga clic en la herramienta _[!UICONTROL Seleccionar una columna]_ y elija la que desee editar.
+1. En la barra de herramientas de la columna, haga clic en la herramienta _[!UICONTROL Select a column]_ y elija la que desee editar.
 
    También puede seleccionarlo en el árbol de estructura. Los parámetros editables de esa columna se muestran en las fichas _[!UICONTROL Configuración]_ y _[!UICONTROL Estilos]_ de la derecha.
 
@@ -219,7 +219,7 @@ En el ejemplo siguiente se describen los pasos para ajustar el relleno y la alin
    * Para **[!UICONTROL Alignment]**, selecciona el icono _Top_, _Middle_ o _Bottom_.
    * Para **[!UICONTROL Padding]**, defina el relleno para todos los lados.
 
-     Seleccione **[!UICONTROL relleno diferente para cada lado]** si desea ajustar el relleno. Haga clic en el icono _Bloquear_ para interrumpir la sincronización.
+     Select **[!UICONTROL Relleno diferente para cada lado]** si desea ajustar el relleno. Haga clic en el icono _Bloquear_ para interrumpir la sincronización.
 
    * Expanda la sección **[!UICONTROL Avanzado]** para definir estilos en línea para la columna.
 
@@ -233,7 +233,7 @@ En el ejemplo siguiente se describen los pasos para ajustar el relleno y la alin
 
 Los tokens funcionan en el nuevo editor del mismo modo que en el antiguo, pero el icono tiene un aspecto diferente. El ejemplo siguiente describe cómo agregar un token de nombre con texto de reserva.
 
-1. Seleccione el componente de texto. Coloque el cursor donde desee que aparezca el token y haga clic en el icono **Agregar personalización**.
+1. Select el componente de texto. Coloque el cursor donde desee que aparezca el token y haga clic en el icono **Agregar personalización**.
 
    ![](assets/personalize-content-1.png)
 
@@ -299,7 +299,7 @@ Aproveche las opciones de vista y validación de contenido disponibles en el edi
 
   * Haga clic en el icono de vista en directo (ojo) para previsualizar el contenido en todos los dispositivos.
 
-  * Seleccione uno de los dispositivos predeterminados o introduzca dimensiones personalizadas para obtener una vista previa del contenido.
+  * Select es uno de los dispositivos predeterminados o introduzca dimensiones personalizadas para obtener una vista previa del contenido.
 
 ### Más opciones {#more-options}
 
@@ -307,7 +307,7 @@ Desde las opciones **Más** del editor de contenido, puede realizar las siguient
 
 ![](assets/more-options-1.png)
 
-* **Restablecer plantilla**: seleccione esta opción para borrar el lienzo visual del diseñador de correo electrónico en una pizarra en blanco y reiniciar la creación de contenido.
+* **Restablecer plantilla**: utilice Select para borrar el lienzo del diseñador de correo electrónico visual en una pizarra en blanco y reiniciar la creación de contenido.
 
 * **Cambia tu diseño**: vuelve a la página _Diseña tu plantilla_. Desde aquí, puede realizar cualquier acción como se describe en la sección [Diseñar su plantilla](#design-your-template).
 

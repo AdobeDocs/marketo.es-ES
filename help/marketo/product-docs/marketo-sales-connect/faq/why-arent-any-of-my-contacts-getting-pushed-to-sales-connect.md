@@ -11,11 +11,11 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '91'
+source-wordcount: '88'
 ht-degree: 12%
 ---
 # ¿Por qué no se inserta ninguno de mis contactos en [!DNL Sales Connect]? {#why-arent-any-of-my-contacts-getting-pushed-to-sales-connect}
 
-Si no se insertaron contactos, es posible que tenga una conexión [!DNL Salesforce] no válida. Ve a tu [[!DNL Salesforce] configuración](https://toutapp.com/login) y desconéctate y vuelve a conectarte. Espere unos 20 minutos para que se restablezca completamente. Si sigue siendo cero después de eso, [envíe un caso](https://nation.marketo.com/t5/Support/ct-p/Support#) al equipo de asistencia.
+Si no se insertaron contactos, es posible que tenga una conexión [!DNL Salesforce] no válida. Ve a tu [[!DNL Salesforce] configuración](https://toutapp.com/login) y desconéctate y vuelve a conectarte. Espere unos 20 minutos para que se restablezca completamente. Si sigue siendo cero después de eso, [envíe un caso](https://experienceleague.adobe.com/support/v2/#) al equipo de asistencia.

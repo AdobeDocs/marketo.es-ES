@@ -13,10 +13,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '311'
-ht-degree: 3%
+source-wordcount: '308'
+ht-degree: 1%
 ---
 # Paso 1 de 4: Instalar la solución de Marketo con la conexión de control de contraseña del propietario de los recursos {#step-1-of-4-install-the-marketo-solution-ropc}
 
@@ -25,7 +25,7 @@ Para poder sincronizar [!DNL Microsoft Dynamics] 365 y Marketo, primero debe ins
 >[!CAUTION]
 >
 >* No habilite la sincronización de entidades personalizada antes de completar la sincronización inicial. Se le notificará por correo electrónico una vez que se haya completado la sincronización inicial.
->* Si tienes Multi-Factor Authentication (MFA) habilitada para tu sincronización de [!DNL Dynamics], debes deshabilitarla para que [!DNL Dynamics] se sincronice correctamente con Marketo. Para obtener más información, comuníquese con [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+>* Si tienes Multi-Factor Authentication (MFA) habilitada para tu sincronización de [!DNL Dynamics], debes deshabilitarla para que [!DNL Dynamics] se sincronice correctamente con Marketo. Para obtener más información, comuníquese con [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/).
 
 >[!NOTE]
 >
@@ -51,7 +51,7 @@ Para poder sincronizar [!DNL Microsoft Dynamics] 365 y Marketo, primero debe ins
 
    ![](assets/image2015-3-19-8-3a34-3a8.png)
 
-1. Haga clic en **[!UICONTROL Elegir archivo]**. Seleccione la solución Marketo Lead Management [descargada](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/download-the-marketo-lead-management-solution.md). Haga clic en **[!UICONTROL Next]**.
+1. Haga clic en **[!UICONTROL Elegir archivo]**. Select es la solución Marketo Lead Management que [descargó](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/sync-setup/download-the-marketo-lead-management-solution.md). Haga clic en **[!UICONTROL Next]**.
 
    ![](assets/image2015-10-9-14-3a44-3a14.png)
 
@@ -91,7 +91,7 @@ Para poder sincronizar [!DNL Microsoft Dynamics] 365 y Marketo, primero debe ins
 
    ![](assets/image2015-3-19-8-3a40-3a38.png)
 
-1. Seleccione **[!UICONTROL Marketo Lead Management]** y haga clic en **[!UICONTROL Publicar todas las personalizaciones]**.
+1. Select **[!UICONTROL Marketo Lead Management]** y haga clic en **[!UICONTROL Publicar todas las personalizaciones]**.
 
    ![](assets/image2015-3-19-8-3a41-3a21.png)
 

@@ -6,13 +6,11 @@ TQID: https://experienceleague.adobe.com/ZHly-bUFbbQwoOD-rheE4vfLCihBCplRjT0SNib
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 693
-ht-degree: 3%
-
+source-wordcount: '690'
+ht-degree: 2%
 ---
-
 # Establecer una zona protegida de acciones de Insight de ventas {#set-up-a-sales-insight-actions-sandbox}
 
 >[!NOTE]
@@ -41,9 +39,9 @@ Una vez que Actions esté habilitada para tu zona protegida de Marketo, deberás
 
 1. Vaya a **Administrador**.
 
-1. Seleccione **Sales Insight**.
+1. Select **Insight de ventas**.
 
-1. Seleccione **Configuración de acciones**.
+1. Select **Configuración de acciones**.
 
    >[!IMPORTANT]
    >
@@ -77,7 +75,7 @@ Las acciones requieren que active primero una nueva instancia con un usuario de 
 
 ## Solicite que la instancia de acciones se convierta para que sea compatible con la zona protegida de Salesforce {#request-your-actions-instance-be-converted}
 
-1. Póngase en contacto con el [Soporte técnico de Marketo Engage](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"} para solicitar que su nueva instancia de acciones de Sales Insight se configure para que sea compatible con la zona protegida de Salesforce.
+1. Póngase en contacto con el [Soporte técnico de Marketo Engage](https://experienceleague.adobe.com/support/v2/){target="_blank"} para solicitar que su nueva instancia de acciones de Sales Insight se configure para que sea compatible con la zona protegida de Salesforce.
 
 1. Pruebe que todo está configurado correctamente intentando iniciar sesión con el botón &quot;Iniciar sesión con Salesforce&quot; de la página toutapp.com/login.
 

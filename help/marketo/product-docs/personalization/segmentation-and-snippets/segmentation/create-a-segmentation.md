@@ -27,13 +27,11 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 246
-ht-degree: 5%
-
+source-wordcount: '243'
+ht-degree: 2%
 ---
-
 # Crear una segmentación {#create-a-segmentation}
 
 La segmentación le permite agrupar personas en perfiles distintos para la creación de informes y el contenido dinámico. A continuación se muestra cómo crearlos.
@@ -66,7 +64,7 @@ La segmentación le permite agrupar personas en perfiles distintos para la creac
    >
    >El número total de segmentos que puede crear en una segmentación depende de la cantidad y el tipo de filtros utilizados, así como de la complejidad de la lógica de los segmentos. Aunque puede crear hasta 100 segmentos utilizando campos estándar, el uso de otros tipos de filtros puede aumentar la complejidad y es posible que la segmentación no se apruebe. Algunos ejemplos son: campos personalizados, miembros de la lista, campos de propietario del posible cliente y fases de ingresos.
    >
-   >Si recibe un mensaje de error durante la aprobación y necesita ayuda para reducir la complejidad de la segmentación, comuníquese con el [Soporte técnico de Marketo](https://nation.marketo.com/t5/Support/ct-p/Support).
+   >Si recibe un mensaje de error durante la aprobación y necesita ayuda para reducir la complejidad de la segmentación, comuníquese con el [Soporte técnico de Marketo](https://experienceleague.adobe.com/support/v2/).
 
 1. Arrastre y suelte los segmentos para cambiar su orden. Una vez finalizado, haz clic en **[!UICONTROL Crear]**.
 
