@@ -19,11 +19,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 247
+source-wordcount: '247'
 ht-degree: 6%
-
 ---
-
 # Configuración de la asignación de organización de Adobe {#set-up-adobe-organization-mapping}
 
 Para sincronizar con aplicaciones de Adobe, como Audience Manager, el conector de Marketo B2B CDP, [!DNL Dynamic Chat], etc., primero debe introducir las credenciales de su organización de IMS de Adobe en Marketo Engage.
