@@ -255,7 +255,7 @@ En [!UICONTROL Design Studio] proporcionaremos una vista de detalles de las plan
 * **Acceso ampliado a la API para suscripciones habilitadas para CRM**: Estamos ampliando el acceso a la API para suscripciones que tienen habilitada una sincronización de CRM para permitir que los usuarios recuperen Compañías, Oportunidades y Vendedores de Marketo Engage.
 * **Compatibilidad con tipos de datos &quot;ocultos&quot; en Forms**: proporciona la capacidad de administrar campos de formulario ocultos mediante API.
 * **Admitir valores de comparación múltiple para isNot Form mediante reglas**: administre la visibilidad de los campos de formulario en función de si el valor de otro campo no es uno de los valores de una lista determinada.
-* **Permitir la configuración de valores para mostrar y enviados en listas seleccionadas por separado**: establezca el valor para mostrar y el valor enviado en un campo por separado. Por ejemplo, mostrar el nombre de un hotel, pero enviar un ID interno al servidor.
+* **Permitir la configuración de valores para mostrar y enviados en listas de Select por separado**: establezca el valor para mostrar y el valor enviado en un campo por separado. Por ejemplo, mostrar el nombre de un hotel, pero enviar un ID interno al servidor.
 * **Permitir la configuración de Deshabilitar el seguimiento de aperturas al crear o actualizar correo electrónico**: cree un correo electrónico con el seguimiento de aperturas deshabilitado.
 
 ## Anuncios
