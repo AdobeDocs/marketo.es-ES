@@ -32,7 +32,7 @@ Cuando se establecen patrones de contenido, este se detecta automáticamente cua
 
    ![](assets/content-settings-create-patterns-hand.png)
 
-1. Añada la extensión URL del dominio donde existe la página web. Seleccione la categoría (por ejemplo, [!UICONTROL Blog], [!UICONTROL Artículo], [!UICONTROL Hoja de datos], [!UICONTROL Comunicado de prensa]).
+1. Añada la extensión URL del dominio donde existe la página web. Select la categoría (por ejemplo, [!UICONTROL Blog], [!UICONTROL Artículo], [!UICONTROL Hoja de datos], [!UICONTROL Comunicado de prensa]).
 
    ![](assets/content-settings-create-content-patterns-dm-hands.png)
 

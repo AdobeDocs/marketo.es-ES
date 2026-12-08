@@ -31,11 +31,11 @@ Se encuentra una dirección URL de destino en la página Definir campaña y defi
 
    ![](assets/web-campaigns-hand-5.jpg)
 
-1. Seleccione **[!UICONTROL Crear nueva campaña web]**.
+1. Select **[!UICONTROL Crear nueva campaña web]**.
 
    ![](assets/create-new-web-campaign-hand.jpg)
 
-1. Agregar **[!UICONTROL nombre de campaña]**. Seleccione un **[!UICONTROL Segmento de destino]**. Agregar **[!UICONTROL URL de destino]**.
+1. Agregar **[!UICONTROL nombre de campaña]**. Select **[!UICONTROL Segmento de destino]**. Agregar **[!UICONTROL URL de destino]**.
 
    ![](assets/set-web-campaign-hands.jpg)
 
@@ -76,11 +76,11 @@ Al hacer clic en el icono de signo más (![—](assets/image2015-2-18-8-3a40-3a5
 
    ![](assets/web-campaigns-hand-5.jpg)
 
-1. Seleccione **[!UICONTROL Crear nueva campaña web]**.
+1. Select **[!UICONTROL Crear nueva campaña web]**.
 
    ![](assets/create-new-web-campaign-hand.jpg)
 
-1. Agregar **[!UICONTROL nombre de campaña]**. Seleccione un **[!UICONTROL Segmento de destino]**. Agregar **[!UICONTROL URL de destino]**.
+1. Agregar **[!UICONTROL nombre de campaña]**. Select **[!UICONTROL Segmento de destino]**. Agregar **[!UICONTROL URL de destino]**.
 
    >[!NOTE]
    >

@@ -74,7 +74,7 @@ Utilice la barra de búsqueda para buscar un fragmento por nombre. Haga clic en 
 
 Personalice las columnas que desee mostrar en la tabla haciendo clic en el icono _Personalizar tabla_ ( ![Personalizar icono de tabla](assets/icon-column-settings.svg) ) en la parte superior derecha.
 
-Seleccione las columnas que desee y haga clic en **[!UICONTROL Aplicar]**.
+Select las columnas que desee y haga clic en **[!UICONTROL Aplicar]**.
 
 ![Personalizar modal de tabla](assets/access-and-manage-fragments-3.png){width="400" zoomable="yes"}
 
@@ -301,9 +301,9 @@ Al crear o editar un correo electrónico o una plantilla de correo electrónico 
 
 1. Para guardar contenido como un fragmento, haga clic en **[!UICONTROL Más]** y elija **[!UICONTROL Guardar como fragmento]**.
 
-1. Seleccione los diferentes elementos que desea incluir en el fragmento.
+1. Select selecciona los diferentes elementos que se incluyen en el fragmento.
 
-   Para seleccionar varias estructuras, mantenga pulsado el botón Mayús o Control.
+   Select varias estructuras manteniendo pulsado el botón Mayús o Control.
 
    Solo puede seleccionar estructuras adyacentes entre sí.
 
