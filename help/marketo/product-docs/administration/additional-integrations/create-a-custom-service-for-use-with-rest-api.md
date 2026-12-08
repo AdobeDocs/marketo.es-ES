@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 1d6f9386d159d2a4b0b363d3a783de02aa68c4b6
 workflow-type: tm+mt
-source-wordcount: '177'
-ht-degree: 15%
+source-wordcount: '193'
+ht-degree: 12%
 ---
 # Creación de un servicio personalizado para utilizarlo con la API de ReST {#create-a-custom-service-for-use-with-rest-api}
 
@@ -42,49 +42,36 @@ Si desea integrarse con Marketo mediante la API de ReST, cree un servicio person
 ## Crear servicio personalizado {#create-custom-service}
 
 1. En Mi Marketo, haz clic en **[!UICONTROL Administrador]**.
+1. Haga clic en **[!UICONTROL LaunchPoint]**.
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-1.png)
 
-1. Haga clic en **[!UICONTROL LaunchPoint]**.
+1. Select **[!UICONTROL Nuevo]** y después **[!UICONTROL Nuevo servicio]**.
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-2.png)
 
-1. Seleccione **[!UICONTROL Nuevo]** y después **[!UICONTROL Nuevo servicio]**.
+1. Escriba un **[!UICONTROL Nombre para mostrar]**, seleccione **[!UICONTROL Personalizado]** para el servicio, escriba una **[!UICONTROL Descripción]** y seleccione el **[!UICONTROL Usuario solo de API]** [creado anteriormente](/help/marketo/product-docs/administration/users-and-roles/create-api-only-user.md). Haga clic en **[!UICONTROL Crear]** cuando haya terminado.
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-3.png)
 
-1. Escriba un **[!UICONTROL Nombre para mostrar]** para el servicio. Seleccione el **[!UICONTROL usuario solo de API]** [creado anteriormente](/help/marketo/product-docs/administration/users-and-roles/create-api-only-user.md).
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-4.png)
-
-1. Haga clic en **[!UICONTROL Crear]**.
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-5.png)
-
-   El servicio se ha creado. Recupere las credenciales para proporcionar acceso.
+   El servicio se ha creado. Recupere las credenciales necesarias para proporcionar acceso.
 
 ## Credenciales para el acceso a API {#credentials-for-api-access}
 
 1. En Mi Marketo, haz clic en **[!UICONTROL Administrador]**.
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-6.png)
-
 1. Haga clic en **[!UICONTROL LaunchPoint]**.
-
-   ![](assets/create-a-custom-service-for-use-with-rest-api-7.png)
-
 1. Haga clic en **[!UICONTROL Ver detalles]** para el servicio [!UICONTROL LaunchPoint] personalizado creado anteriormente.
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-8.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-4.png)
 
 1. Haga clic en **[!UICONTROL Obtener token]**.
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-9.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-5.png)
 
-1. Proporcione el **[!UICONTROL ID de cliente]**, **[!UICONTROL Secreto de cliente]**, **[!UICONTROL Usuario autorizado]** y **[!UICONTROL Token]** a la persona responsable de establecer la conexión.
+1. Copie y guarde **[!UICONTROL ID de cliente]**, **[!UICONTROL Secreto de cliente]**, **[!UICONTROL Usuario autorizado]** y **[!UICONTROL Token]**, y proporcióneselos a la persona responsable de establecer la conexión.
 
-   ![](assets/create-a-custom-service-for-use-with-rest-api-10.png)
+   ![](assets/create-a-custom-service-for-use-with-rest-api-6.png)
 
 >[!CAUTION]
 >
->No comparta esta información, ya que proporciona acceso a sus datos.
+>No comparta esta información con nadie más, ya que proporciona acceso a sus datos.
