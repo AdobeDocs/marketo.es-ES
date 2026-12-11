@@ -18,11 +18,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
 workflow-type: tm+mt
-source-wordcount: 234
+source-wordcount: '234'
 ht-degree: 3%
-
 ---
-
 # Información general de perspectivas del correo electrónico {#email-insights-overview}
 
 **[!UICONTROL Perspectivas de correo electrónico]** proporciona información valiosa a partir de datos históricos para los especialistas en marketing por correo electrónico. Consta de dos secciones separadas pero asociadas: [!UICONTROL Analytics] y [!UICONTROL Sends].
