@@ -16,14 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
-source-wordcount: '191'
-ht-degree: 10%
+source-wordcount: '242'
+ht-degree: 8%
 ---
 # Creación de un segmento mediante una lista estática {#create-a-segment-using-a-static-list}
 
 Segmente a los visitantes web conocidos cuando visiten su sitio web en función de si están o no en una de sus [listas estáticas](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md) de Marketo.
+
+>[!IMPORTANT]
+>
+>La sincronización de pertenencia a listas estáticas es un recurso compartido. Aunque la sincronización está programada para ejecutarse cada 10 minutos, los cambios de pertenencia pueden tardar hasta 12 horas en aparecer en RTP. Como resultado, es posible que no aparezca inmediatamente en RTP el hecho de agregar o quitar personas de una lista estática en Marketo.
 
 1. Vaya a **[!UICONTROL Segmentos]**.
 
