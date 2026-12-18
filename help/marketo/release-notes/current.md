@@ -26,7 +26,7 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
 source-wordcount: '604'
 ht-degree: 9%
@@ -49,7 +49,7 @@ Las siguientes características caen dentro del ciclo de lanzamiento estándar y
    <th style="width:25%">Documentación</th>
   </tr>
   <tr>
-   <td><strong>Seguimiento de correo electrónico en el nivel de persona</strong>: las invalidaciones del seguimiento de correo electrónico en el nivel de persona le permiten controlar la apertura del correo electrónico y el rastreo de clics de una persona individual; se admiten los requisitos de consentimiento y privacidad.</td>
+   <td><strong>Seguimiento de correo electrónico en el nivel de persona</strong>: las invalidaciones del seguimiento de correo electrónico en el nivel de persona le permiten controlar la apertura de correos electrónicos y el rastreo de clics de una persona individual, lo que admite requisitos de consentimiento y privacidad.</td>
    <td>Publicado</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">Seguimiento de correo electrónico a nivel de persona</a></td>
   </tr>
