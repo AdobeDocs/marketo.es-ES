@@ -13,18 +13,18 @@ feature_v2:
     internal-label: Templates
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: f8f9d0bc881c93c43ff736d1e5434f67c5432a70
 workflow-type: tm+mt
-source-wordcount: '246'
+source-wordcount: '238'
 ht-degree: 4%
 ---
 # Cómo insertar campos dinámicos {#how-to-insert-dynamic-fields}
 
-Le permitimos personalizar sus plantillas de correo electrónico con atributos predefinidos como `{{first_name}}` o `{{company}}`. Estos campos le permiten enviar por correo electrónico varios contactos y autocompletar estos campos sin tener que escribirlos por separado para cada contacto.
+Le permitimos personalizar sus plantillas de correo electrónico con atributos predefinidos como `{{first_name}}` o `{{company}}`. Estos campos permiten personalizar correos electrónicos para varios contactos sin introducir manualmente la información de cada contacto.
 
 >[!TIP]
 >
->El campo &quot;first_name&quot; y &quot;company&quot; son los únicos campos que se verán tanto en [!DNL Sales Connect] como en [!DNL Salesforce]. Eso significa que si un contacto no existe en la [aplicación web](https://toutapp.com/login), buscamos en [!DNL Salesforce] para ver si podemos encontrar un registro de contacto/posible cliente con una dirección de correo electrónico que coincida. A continuación, se utiliza la información de ese registro para rellenar el campo.
+>Los campos &quot;first_name&quot;, &quot;last_name&quot;, &quot;name&quot; y &quot;company&quot; se comprobarán tanto en Sales Connect como en Salesforce. Si uno de estos campos está en blanco para un contacto en la [aplicación web](https://toutapp.com/login), buscamos en [!DNL Salesforce] un contacto o posible cliente con una dirección de correo electrónico que coincida y usamos el valor de ese registro. A continuación, se utiliza la información de ese registro para rellenar el campo.
 
 ## Insertar un campo dinámico en una plantilla {#insert-a-dynamic-field-into-a-template}
 
@@ -36,8 +36,8 @@ Le permitimos personalizar sus plantillas de correo electrónico con atributos p
    >
    >Al enviar por correo electrónico contactos que existen en [!DNL Sales Connect], puede utilizar los campos dinámicos básicos. Estos extraerán directamente del contacto.
 
-Si está enviando por correo electrónico a contactos que existen en [!DNL Salesforce], puede aprovechar los campos dinámicos de [!DNL Salesforce]. Todas comienzan con &quot;sfdc&quot;. Siempre que tenga una conexión con [!DNL Salesforce], estos campos llamarán directamente al posible cliente/contacto de [!DNL Salesforce] para rellenar la información en la plantilla.
+Si está enviando por correo electrónico a contactos que existen en [!DNL Salesforce], puede aprovechar los campos dinámicos de [!DNL Salesforce]. Todas comienzan con &quot;sfdc&quot;. Siempre que tenga una conexión con [!DNL Salesforce], estos campos extraerán información directamente del posible cliente o contacto de [!DNL Salesforce] para rellenar la información en la plantilla.
 
 ## Insertar campos dinámicos en una línea de asunto {#insert-dynamic-fields-in-a-subject-line}
 
-Simplemente, cópielos y péguelos manualmente en el campo de asunto de un correo electrónico, teniendo cuidado de garantizar que tenga el formato adecuado.
+Copie y pegue los campos dinámicos en el campo de asunto del correo electrónico, asegurándose de que su formato sea correcto.
